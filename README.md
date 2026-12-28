@@ -1,8 +1,8 @@
-# PocketCade Game Packs
+# PocketCade–CozyClass Game Packs
 
-Public, data-only game package catalog for PocketCade.
+Public, data-only game package catalog for PocketCade and CozyClass.
 
-This repository intentionally contains **no PocketCade application source code, executable Dart, or credentials**. PocketCade keeps trusted reusable game engines and renderers in the private app repository and downloads versioned JSON definitions from here.
+This repository intentionally contains **no PocketCade application source code, executable Dart, or credentials**. Both host applications will consume a pinned, private, independently maintained compiled engine framework and load validated versioned game data from here. PocketCade retains its working local integration until Phase A validation; CozyClass full runtime integration is deferred. No host app source, learner/account data, secret, token, executable script or engine implementation belongs here.
 
 ## Development release policy
 
@@ -27,3 +27,9 @@ The app validates package identity, version, engine family, required rules, pres
 - SHA-256 integrity hashes in `catalog.json`
 - installed downloadable games remain playable offline
 - packages configure trusted PocketCade capabilities; they cannot ship arbitrary executable code
+
+## Shared host compatibility — Phase A approved (2026-12-28)
+
+Target: support shared, PocketCade-exclusive and CozyClass-exclusive packs using validated compatibility and required engine/API metadata. Pack content may include game rules, levels, approved presentation assets and audio, content translations and difficulty profiles. Only allowlisted compiled engine capabilities execute; applications retain their own UI, mascot, locale preferences, rewards and permissions. Host eligibility never grants access to private data. Schema v2 remains the existing compatibility baseline until a versioned replacement and migration have been validated. The current 30 definitions remain PocketCade content; this documentation does not declare them CozyClass-compatible.
+
+Initial inventory check: all 30 package JSON files exist and their UTF-8 SHA-256 digests match catalog.json (5 bundled, 25 downloadable). All 30 catalog URLs currently use the historical repository name `PocketCade-Game-Packs`; PocketCade's download constant and release tooling also reference that former name. Reconcile URL migration with the consumer in A16, verify raw download and rollback before changing the live distribution catalog. No catalog entries, versions, package bytes, hashes or URLs have been changed by this documentation checkpoint. A19 is the consolidated cross-repository validation and A20 is formal owner acceptance.
