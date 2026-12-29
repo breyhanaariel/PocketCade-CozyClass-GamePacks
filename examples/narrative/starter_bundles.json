@@ -1,0 +1,423 @@
+{
+  "visual_novel": {
+    "story": {
+      "id": "visual_novel",
+      "schemaVersion": 1,
+      "defaultLocale": "en",
+      "startChapter": "intro",
+      "chapters": {
+        "intro": {
+          "id": "intro",
+          "startNode": "intro",
+          "nodes": {
+            "intro": {
+              "type": "dialogue",
+              "mode": "cinematic",
+              "textKey": "intro",
+              "next": "decision"
+            },
+            "decision": {
+              "type": "choice",
+              "choices": [
+                {
+                  "id": "stay",
+                  "textKey": "choice.stay",
+                  "destination": "end"
+                },
+                {
+                  "id": "leave",
+                  "textKey": "choice.leave",
+                  "destination": "alternate"
+                }
+              ]
+            },
+            "end": {
+              "type": "endingUnlocked",
+              "textKey": "end",
+              "data": {
+                "ending": "stay"
+              }
+            },
+            "alternate": {
+              "type": "endingUnlocked",
+              "textKey": "alternate",
+              "data": {
+                "ending": "leave"
+              }
+            }
+          }
+        }
+      }
+    },
+    "localization": {
+      "en": {
+        "intro": "A friend waits at the gate.",
+        "choice.stay": "Stay",
+        "choice.leave": "Leave",
+        "end": "You stay together.",
+        "alternate": "You head home."
+      },
+      "es": {
+        "intro": "Una amistad te espera en la puerta.",
+        "choice.stay": "Quedarte",
+        "choice.leave": "Irte",
+        "end": "Se quedan juntos.",
+        "alternate": "Regresas a casa."
+      }
+    }
+  },
+  "interactive_fiction": {
+    "story": {
+      "id": "interactive_fiction",
+      "schemaVersion": 1,
+      "defaultLocale": "en",
+      "startChapter": "intro",
+      "chapters": {
+        "intro": {
+          "id": "intro",
+          "startNode": "intro",
+          "nodes": {
+            "intro": {
+              "type": "narration",
+              "mode": "nvl",
+              "textKey": "intro",
+              "next": "end"
+            },
+            "end": {
+              "type": "endingUnlocked",
+              "textKey": "end",
+              "data": {
+                "ending": "discovered"
+              }
+            }
+          }
+        }
+      }
+    },
+    "localization": {
+      "en": {
+        "intro": "The letter lies unopened.",
+        "end": "You discover its secret."
+      },
+      "es": {
+        "intro": "La carta sigue cerrada.",
+        "end": "Descubres su secreto."
+      }
+    }
+  },
+  "relationship": {
+    "story": {
+      "id": "relationship",
+      "schemaVersion": 1,
+      "defaultLocale": "en",
+      "startChapter": "intro",
+      "chapters": {
+        "intro": {
+          "id": "intro",
+          "startNode": "intro",
+          "nodes": {
+            "intro": {
+              "type": "choice",
+              "choices": [
+                {
+                  "id": "help",
+                  "textKey": "choice.help",
+                  "destination": "end",
+                  "effects": [
+                    {
+                      "type": "relationship",
+                      "target": "friend.trust",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "id": "wait",
+                  "textKey": "choice.wait",
+                  "destination": "alternate"
+                }
+              ]
+            },
+            "end": {
+              "type": "endingUnlocked",
+              "textKey": "end",
+              "data": {
+                "ending": "trust"
+              }
+            },
+            "alternate": {
+              "type": "endingUnlocked",
+              "textKey": "alternate",
+              "data": {
+                "ending": "wait"
+              }
+            }
+          }
+        }
+      }
+    },
+    "localization": {
+      "en": {
+        "choice.help": "Offer help",
+        "choice.wait": "Wait",
+        "end": "Trust grows.",
+        "alternate": "You wait."
+      },
+      "es": {
+        "choice.help": "Ofrecer ayuda",
+        "choice.wait": "Esperar",
+        "end": "Crece la confianza.",
+        "alternate": "Esperas."
+      }
+    }
+  },
+  "mystery": {
+    "story": {
+      "id": "mystery",
+      "schemaVersion": 1,
+      "defaultLocale": "en",
+      "startChapter": "intro",
+      "chapters": {
+        "intro": {
+          "id": "intro",
+          "startNode": "intro",
+          "nodes": {
+            "intro": {
+              "type": "clueUnlocked",
+              "textKey": "intro",
+              "data": {
+                "clue": "letter"
+              },
+              "next": "decision"
+            },
+            "decision": {
+              "type": "choice",
+              "choices": [
+                {
+                  "id": "solve",
+                  "textKey": "choice.solve",
+                  "destination": "end",
+                  "condition": "clue.letter"
+                },
+                {
+                  "id": "leave",
+                  "textKey": "choice.leave",
+                  "destination": "alternate"
+                }
+              ]
+            },
+            "end": {
+              "type": "endingUnlocked",
+              "textKey": "end",
+              "data": {
+                "ending": "solved"
+              }
+            },
+            "alternate": {
+              "type": "endingUnlocked",
+              "textKey": "alternate",
+              "data": {
+                "ending": "unresolved"
+              }
+            }
+          }
+        }
+      }
+    },
+    "localization": {
+      "en": {
+        "intro": "You find a letter.",
+        "choice.solve": "Solve the mystery",
+        "choice.leave": "Leave",
+        "end": "Mystery solved.",
+        "alternate": "The mystery remains."
+      },
+      "es": {
+        "intro": "Encuentras una carta.",
+        "choice.solve": "Resolver el misterio",
+        "choice.leave": "Irte",
+        "end": "Misterio resuelto.",
+        "alternate": "El misterio continúa."
+      }
+    }
+  },
+  "quest": {
+    "story": {
+      "id": "quest",
+      "schemaVersion": 1,
+      "defaultLocale": "en",
+      "startChapter": "intro",
+      "chapters": {
+        "intro": {
+          "id": "intro",
+          "startNode": "intro",
+          "nodes": {
+            "intro": {
+              "type": "stateChanged",
+              "textKey": "intro",
+              "data": {
+                "effects": [
+                  {
+                    "type": "setLocation",
+                    "target": "garden"
+                  },
+                  {
+                    "type": "questProgress",
+                    "target": "visit",
+                    "goal": 1,
+                    "value": 1
+                  },
+                  {
+                    "type": "advanceTime",
+                    "target": "clock",
+                    "value": 1
+                  }
+                ]
+              },
+              "next": "end"
+            },
+            "end": {
+              "type": "endingUnlocked",
+              "textKey": "end",
+              "data": {
+                "ending": "visit"
+              }
+            }
+          }
+        }
+      }
+    },
+    "localization": {
+      "en": {
+        "intro": "Visit the garden.",
+        "end": "Objective complete."
+      },
+      "es": {
+        "intro": "Visita el jardín.",
+        "end": "Objetivo cumplido."
+      }
+    }
+  },
+  "timed_adventure": {
+    "story": {
+      "id": "timed_adventure",
+      "schemaVersion": 1,
+      "defaultLocale": "en",
+      "startChapter": "intro",
+      "chapters": {
+        "intro": {
+          "id": "intro",
+          "startNode": "intro",
+          "nodes": {
+            "intro": {
+              "type": "choice",
+              "data": {
+                "timeoutChoice": "wait"
+              },
+              "choices": [
+                {
+                  "id": "go",
+                  "textKey": "choice.go",
+                  "destination": "end",
+                  "timeoutMs": 3000
+                },
+                {
+                  "id": "wait",
+                  "textKey": "choice.wait",
+                  "destination": "alternate"
+                }
+              ]
+            },
+            "end": {
+              "type": "endingUnlocked",
+              "textKey": "end",
+              "data": {
+                "ending": "go"
+              }
+            },
+            "alternate": {
+              "type": "endingUnlocked",
+              "textKey": "alternate",
+              "data": {
+                "ending": "wait"
+              }
+            }
+          }
+        }
+      }
+    },
+    "localization": {
+      "en": {
+        "choice.go": "Go now",
+        "choice.wait": "Wait",
+        "end": "You chose the path.",
+        "alternate": "You wait safely."
+      },
+      "es": {
+        "choice.go": "Ir ahora",
+        "choice.wait": "Esperar",
+        "end": "Elegiste el camino.",
+        "alternate": "Esperas a salvo."
+      }
+    }
+  },
+  "educational": {
+    "story": {
+      "id": "educational",
+      "schemaVersion": 1,
+      "defaultLocale": "en",
+      "startChapter": "intro",
+      "chapters": {
+        "intro": {
+          "id": "intro",
+          "startNode": "intro",
+          "nodes": {
+            "intro": {
+              "type": "choice",
+              "choices": [
+                {
+                  "id": "yes",
+                  "textKey": "choice.yes",
+                  "destination": "end"
+                },
+                {
+                  "id": "try",
+                  "textKey": "choice.try",
+                  "destination": "alternate"
+                }
+              ]
+            },
+            "end": {
+              "type": "endingUnlocked",
+              "textKey": "end",
+              "data": {
+                "ending": "learned"
+              }
+            },
+            "alternate": {
+              "type": "endingUnlocked",
+              "textKey": "alternate",
+              "data": {
+                "ending": "practice"
+              }
+            }
+          }
+        }
+      }
+    },
+    "localization": {
+      "en": {
+        "choice.yes": "Ready to learn",
+        "choice.try": "Practice first",
+        "end": "Keep learning!",
+        "alternate": "Practice at your pace."
+      },
+      "es": {
+        "choice.yes": "Listo para aprender",
+        "choice.try": "Practicar primero",
+        "end": "¡Sigue aprendiendo!",
+        "alternate": "Practica a tu ritmo."
+      }
+    }
+  }
+}

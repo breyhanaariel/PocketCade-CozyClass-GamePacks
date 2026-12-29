@@ -1,0 +1,3 @@
+# Narrative developer starter bundles
+
+Seven inline data-only source bundles (visual novel, interactive fiction, relationship, mystery, quests, timed adventure, educational) plus the modular puzzle example. Each inline source contains a story with embedded chapter definitions and English/Spanish locale maps. These are developer fixtures, not catalog entries, production titles, complete genres or CozyClass integration. Load through NarrativeSourceBundle and NarrativeCompiler, validate with the shared `bin/validate_narrative_starters.dart` tool. Existing 30 package catalog bytes are not affected. Source inventory checked; runtime validation is pending the consolidated B11 checkpoint.
