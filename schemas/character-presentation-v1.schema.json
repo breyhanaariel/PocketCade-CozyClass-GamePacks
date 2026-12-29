@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Optional character presentation v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "role",
+    "poses"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "role": {
+      "enum": [
+        "player",
+        "token",
+        "portrait",
+        "guide",
+        "companion",
+        "opponent",
+        "participant",
+        "npc"
+      ]
+    },
+    "poses": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "idle",
+          "walk",
+          "run",
+          "jump",
+          "slide",
+          "catchItem",
+          "collect",
+          "happy",
+          "sad",
+          "celebrate",
+          "win",
+          "lose",
+          "sleep",
+          "think",
+          "point",
+          "surprised",
+          "excited"
+        ]
+      },
+      "contains": {
+        "const": "idle"
+      }
+    },
+    "scale": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 4,
+      "default": 1
+    },
+    "anchorX": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0.5
+    },
+    "anchorY": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0.5
+    }
+  }
+}
