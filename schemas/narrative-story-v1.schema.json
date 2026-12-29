@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Narrative story source manifest (Phase B staged)",
+  "type": "object",
+  "required": [
+    "id",
+    "schemaVersion",
+    "defaultLocale",
+    "startChapter",
+    "chapters"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "defaultLocale": {
+      "type": "string",
+      "minLength": 2
+    },
+    "startChapter": {
+      "type": "string",
+      "minLength": 1
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "chapters": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "file": {
+            "type": "string",
+            "pattern": "^chapters/[a-zA-Z0-9_-]+\\.ya?ml$"
+          }
+        }
+      }
+    }
+  }
+}

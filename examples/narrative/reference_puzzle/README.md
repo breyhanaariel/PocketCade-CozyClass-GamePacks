@@ -1,0 +1,3 @@
+# Narrative puzzle reference (staged Phase B)
+
+Data-only authoring example. Not a catalog entry, commercial game, approved downloadable pack or validated release. The host supplies the allowlisted compiled `reference_puzzle` child session; content cannot register implementations. The existing M05 YAML format is preserved. English and Spanish use identical keys. Do not add this example to the existing 30-game catalog until the app loader, integrity checks, story schema, localized content and runtime have passed B11 and the owner authorizes the relevant presentation/deployment scope. The schema describes this source manifest only; full module validation and content integration remain in progress.

@@ -1,0 +1,10 @@
+id: narrative_puzzle_reference
+schemaVersion: 1
+defaultLocale: en
+startChapter: intro
+metadata:
+  titleKey: title
+  developerOnly: true
+chapters:
+  intro:
+    file: chapters/intro.yaml

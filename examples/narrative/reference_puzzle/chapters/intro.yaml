@@ -1,0 +1,23 @@
+id: intro
+startNode: start
+nodes:
+  start:
+    type: dialogue
+    textKey: start
+    next: puzzle
+  puzzle:
+    type: miniGame
+    data:
+      engine: reference_puzzle
+      success: solved
+      failure: retry
+  solved:
+    type: endingUnlocked
+    textKey: solved
+    data:
+      ending: solved
+  retry:
+    type: endingUnlocked
+    textKey: retry
+    data:
+      ending: retry
