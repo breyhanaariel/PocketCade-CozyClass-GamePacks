@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "installed_reference",
+  "version": "0.1.0-dev.1",
+  "story": {
+    "id": "installed_reference",
+    "schemaVersion": 1,
+    "defaultLocale": "en",
+    "startChapter": "intro",
+    "chapters": {
+      "intro": {
+        "id": "intro",
+        "startNode": "intro",
+        "nodes": {
+          "intro": {
+            "type": "dialogue",
+            "mode": "cinematic",
+            "textKey": "intro",
+            "next": "decision",
+            "data": {
+              "effects": [
+                {
+                  "type": "setLocation",
+                  "target": "gate"
+                },
+                {
+                  "type": "questProgress",
+                  "target": "visit",
+                  "goal": 1,
+                  "value": 1
+                }
+              ],
+              "commands": [
+                {
+                  "type": "cameraZoom",
+                  "durationMs": 250,
+                  "parameters": {
+                    "scale": 1.1
+                  }
+                }
+              ]
+            }
+          },
+          "decision": {
+            "type": "choice",
+            "choices": [
+              {
+                "id": "stay",
+                "textKey": "choice.stay",
+                "destination": "qte"
+              },
+              {
+                "id": "leave",
+                "textKey": "choice.leave",
+                "destination": "alternate"
+              }
+            ]
+          },
+          "end": {
+            "type": "endingUnlocked",
+            "textKey": "end",
+            "data": {
+              "ending": "stay"
+            }
+          },
+          "alternate": {
+            "type": "endingUnlocked",
+            "textKey": "alternate",
+            "data": {
+              "ending": "leave"
+            }
+          },
+          "qte": {
+            "type": "qte",
+            "textKey": "qte",
+            "data": {
+              "qteType": "rapidTap",
+              "deadlineMs": 5000,
+              "requiredCount": 3,
+              "success": "end",
+              "failure": "alternate"
+            }
+          }
+        }
+      }
+    },
+    "metadata": {
+      "scheduledEvents": [
+        {
+          "id": "letter",
+          "day": 1,
+          "effects": [
+            {
+              "type": "message",
+              "target": "friend",
+              "value": "message.letter"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "localization": {
+    "en": {
+      "intro": "A friend waits at the gate.",
+      "choice.stay": "Stay",
+      "choice.leave": "Leave",
+      "end": "You stay together.",
+      "alternate": "You head home.",
+      "reference.title": "Garden Gate",
+      "reference.warning": "Developer reference story.",
+      "reference.hit": "Tap when the signal pulses",
+      "reference.swipe": "Swipe to escape",
+      "reference.assist": "Use accessible alternative",
+      "reference.manual_slot": "Manual save {number}",
+      "reference.auto": "Automatic save",
+      "reference.quick": "Quick save",
+      "reference.chapter": "Chapter save",
+      "reference.no_save": "No saved story in this slot.",
+      "reference.skip": "Skip read dialogue",
+      "reference.auto_play": "Auto-play",
+      "reference.state": "Story progress",
+      "reference.inventory": "Inventory",
+      "reference.relationships": "Relationships",
+      "reference.clues": "Clues",
+      "reference.tap": "Tap",
+      "reference.hold": "Hold",
+      "reference.sequence": "Sequence",
+      "reference.world": "World and quests",
+      "reference.messages": "Messages",
+      "reference.graph": "Story graph",
+      "reference.thumbnail": "Saved preview",
+      "message.letter": "Meet me at the gate.",
+      "qte": "Tap three times."
+    },
+    "es": {
+      "intro": "Una amistad te espera en la puerta.",
+      "choice.stay": "Quedarte",
+      "choice.leave": "Irte",
+      "end": "Se quedan juntos.",
+      "alternate": "Regresas a casa.",
+      "reference.title": "La puerta del jardín",
+      "reference.warning": "Historia de referencia para desarrolladores.",
+      "reference.hit": "Toca cuando pulse la señal",
+      "reference.swipe": "Desliza para escapar",
+      "reference.assist": "Usar alternativa accesible",
+      "reference.manual_slot": "Guardado manual {number}",
+      "reference.auto": "Guardado automático",
+      "reference.quick": "Guardado rápido",
+      "reference.chapter": "Guardado de capítulo",
+      "reference.no_save": "No hay una historia guardada en esta ranura.",
+      "reference.skip": "Saltar diálogo leído",
+      "reference.auto_play": "Reproducción automática",
+      "reference.state": "Progreso de la historia",
+      "reference.inventory": "Inventario",
+      "reference.relationships": "Relaciones",
+      "reference.clues": "Pistas",
+      "reference.tap": "Tocar",
+      "reference.hold": "Mantener pulsado",
+      "reference.sequence": "Secuencia",
+      "reference.world": "Mundo y misiones",
+      "reference.messages": "Mensajes",
+      "reference.graph": "Grafo de historia",
+      "reference.thumbnail": "Vista guardada",
+      "message.letter": "Nos vemos en la puerta.",
+      "qte": "Toca tres veces."
+    }
+  }
+}
