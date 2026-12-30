@@ -1,0 +1,1390 @@
+[
+  {
+    "schemaVersion": 2,
+    "world": {
+      "schemaVersion": 1,
+      "id": "rpg.peaceful_village",
+      "combatMode": "peaceful",
+      "startRegion": "rpg.peaceful_village.entry",
+      "regions": [
+        {
+          "id": "rpg.peaceful_village.entry",
+          "perspective": "topDown",
+          "width": 6,
+          "height": 5,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                1,
+                0
+              ],
+              "destination": "rpg.peaceful_village.interior",
+              "arrival": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rpg.peaceful_village.interior",
+          "perspective": "topDown",
+          "width": 4,
+          "height": 4,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                0,
+                0
+              ],
+              "destination": "rpg.peaceful_village.entry",
+              "arrival": [
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "localization": {
+        "en": {
+          "title": "Peaceful Village"
+        },
+        "es": {
+          "title": "Aldea tranquila"
+        }
+      }
+    },
+    "activity": "rpg.farming",
+    "goal": 3,
+    "enemyHealth": 0,
+    "enemyDamage": 0,
+    "classId": "rpg.keeper",
+    "cooperative": false,
+    "narrative": false,
+    "labels": {
+      "en": {
+        "title": "Peaceful Village",
+        "gather": "Gather or Harvest",
+        "craft": "Craft Tool",
+        "equip": "Equip / Unequip",
+        "consume": "Eat",
+        "buy": "Buy Food",
+        "sell": "Sell Wood",
+        "talk": "Talk to Guide",
+        "assist": "Companion Help",
+        "attack": "Attack",
+        "defend": "Defend",
+        "wait": "Advance Day",
+        "jump": "Jump",
+        "portal": "Enter / Exit",
+        "startPuzzle": "Start Puzzle",
+        "solvePuzzle": "Solve Puzzle",
+        "cancelPuzzle": "Cancel Puzzle",
+        "health": "Health",
+        "energy": "Energy",
+        "level": "Level",
+        "xp": "XP",
+        "quest": "Quest",
+        "inventory": "Inventory",
+        "relationship": "Friendship",
+        "day": "Day",
+        "region": "Region",
+        "enemy": "Enemy",
+        "save": "Save",
+        "load": "Load",
+        "reset": "Start Over",
+        "pause": "Pause",
+        "resume": "Resume",
+        "north": "Up",
+        "south": "Down",
+        "east": "Right",
+        "west": "Left",
+        "error": "Action unavailable or failed",
+        "npc": "Guide",
+        "guide": "Guide Available",
+        "puzzle": "Puzzle",
+        "status": "Status",
+        "host": "Host",
+        "join": "Join",
+        "leave": "Leave",
+        "address": "Host Address",
+        "code": "Join Code",
+        "coop": "Cooperative Session",
+        "resource": "Resource",
+        "wood": "Wood",
+        "food": "Food",
+        "tool": "Tool",
+        "coin": "Coin",
+        "ally": "Companion",
+        "intro": "Explore the region, complete the quest and save your progress.",
+        "farming": "Farming",
+        "fishing": "Fishing",
+        "cooking": "Cooking",
+        "crafting": "Crafting",
+        "shopEconomy": "Shop",
+        "petCare": "Pet Care",
+        "activityStep": "Next Activity Step",
+        "manual": "Manual",
+        "auto": "Automatic",
+        "rpgReferences": "RPG References",
+        "questComplete": "Quest Complete",
+        "guideLine": "Welcome! Explore and help our village.",
+        "storyLine": "The academy guide invites you to solve a puzzle.",
+        "storyEnd": "You solved the academy puzzle.",
+        "lanWarning": "Use only on a trusted local Wi-Fi network. Keep this screen open on the host."
+      },
+      "es": {
+        "title": "Aldea tranquila",
+        "gather": "Recolectar o Cosechar",
+        "craft": "Fabricar Herramienta",
+        "equip": "Equipar / Desequipar",
+        "consume": "Comer",
+        "buy": "Comprar Comida",
+        "sell": "Vender Madera",
+        "talk": "Hablar con Guía",
+        "assist": "Ayuda del Compañero",
+        "attack": "Atacar",
+        "defend": "Defender",
+        "wait": "Avanzar Día",
+        "jump": "Saltar",
+        "portal": "Entrar / Salir",
+        "startPuzzle": "Iniciar Rompecabezas",
+        "solvePuzzle": "Resolver Rompecabezas",
+        "cancelPuzzle": "Cancelar Rompecabezas",
+        "health": "Salud",
+        "energy": "Energía",
+        "level": "Nivel",
+        "xp": "XP",
+        "quest": "Misión",
+        "inventory": "Inventario",
+        "relationship": "Amistad",
+        "day": "Día",
+        "region": "Región",
+        "enemy": "Enemigo",
+        "save": "Guardar",
+        "load": "Cargar",
+        "reset": "Reiniciar",
+        "pause": "Pausar",
+        "resume": "Continuar",
+        "north": "Arriba",
+        "south": "Abajo",
+        "east": "Derecha",
+        "west": "Izquierda",
+        "error": "Acción no disponible o fallida",
+        "npc": "Guía",
+        "guide": "Guía Disponible",
+        "puzzle": "Rompecabezas",
+        "status": "Estado",
+        "host": "Alojar",
+        "join": "Unirse",
+        "leave": "Salir",
+        "address": "Dirección del Anfitrión",
+        "code": "Código de Acceso",
+        "coop": "Sesión Cooperativa",
+        "resource": "Recurso",
+        "wood": "Madera",
+        "food": "Comida",
+        "tool": "Herramienta",
+        "coin": "Moneda",
+        "ally": "Compañero",
+        "intro": "Explora la región, completa la misión y guarda tu progreso.",
+        "farming": "Agricultura",
+        "fishing": "Pesca",
+        "cooking": "Cocina",
+        "crafting": "Artesanía",
+        "shopEconomy": "Tienda",
+        "petCare": "Cuidado de Mascotas",
+        "activityStep": "Siguiente Paso",
+        "manual": "Manual",
+        "auto": "Automático",
+        "rpgReferences": "Referencias RPG",
+        "questComplete": "Misión Completa",
+        "guideLine": "¡Bienvenido! Explora y ayuda a nuestra aldea.",
+        "storyLine": "La guía de la academia te invita a resolver un rompecabezas.",
+        "storyEnd": "Resolviste el rompecabezas de la academia.",
+        "lanWarning": "Usa solo una red Wi-Fi local de confianza. Mantén abierta esta pantalla en el anfitrión."
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "world": {
+      "schemaVersion": 1,
+      "id": "rpg.dungeon_adventure",
+      "combatMode": "turnBased",
+      "startRegion": "rpg.dungeon_adventure.entry",
+      "regions": [
+        {
+          "id": "rpg.dungeon_adventure.entry",
+          "perspective": "topDown",
+          "width": 6,
+          "height": 5,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                1,
+                0
+              ],
+              "destination": "rpg.dungeon_adventure.interior",
+              "arrival": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rpg.dungeon_adventure.interior",
+          "perspective": "topDown",
+          "width": 4,
+          "height": 4,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                0,
+                0
+              ],
+              "destination": "rpg.dungeon_adventure.entry",
+              "arrival": [
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "localization": {
+        "en": {
+          "title": "Dungeon Adventure"
+        },
+        "es": {
+          "title": "Aventura en la mazmorra"
+        }
+      }
+    },
+    "activity": "rpg.gathering",
+    "goal": 1,
+    "enemyHealth": 9,
+    "enemyDamage": 2,
+    "classId": "rpg.guardian",
+    "cooperative": false,
+    "narrative": false,
+    "labels": {
+      "en": {
+        "title": "Dungeon Adventure",
+        "gather": "Gather or Harvest",
+        "craft": "Craft Tool",
+        "equip": "Equip / Unequip",
+        "consume": "Eat",
+        "buy": "Buy Food",
+        "sell": "Sell Wood",
+        "talk": "Talk to Guide",
+        "assist": "Companion Help",
+        "attack": "Attack",
+        "defend": "Defend",
+        "wait": "Advance Day",
+        "jump": "Jump",
+        "portal": "Enter / Exit",
+        "startPuzzle": "Start Puzzle",
+        "solvePuzzle": "Solve Puzzle",
+        "cancelPuzzle": "Cancel Puzzle",
+        "health": "Health",
+        "energy": "Energy",
+        "level": "Level",
+        "xp": "XP",
+        "quest": "Quest",
+        "inventory": "Inventory",
+        "relationship": "Friendship",
+        "day": "Day",
+        "region": "Region",
+        "enemy": "Enemy",
+        "save": "Save",
+        "load": "Load",
+        "reset": "Start Over",
+        "pause": "Pause",
+        "resume": "Resume",
+        "north": "Up",
+        "south": "Down",
+        "east": "Right",
+        "west": "Left",
+        "error": "Action unavailable or failed",
+        "npc": "Guide",
+        "guide": "Guide Available",
+        "puzzle": "Puzzle",
+        "status": "Status",
+        "host": "Host",
+        "join": "Join",
+        "leave": "Leave",
+        "address": "Host Address",
+        "code": "Join Code",
+        "coop": "Cooperative Session",
+        "resource": "Resource",
+        "wood": "Wood",
+        "food": "Food",
+        "tool": "Tool",
+        "coin": "Coin",
+        "ally": "Companion",
+        "intro": "Explore the region, complete the quest and save your progress.",
+        "farming": "Farming",
+        "fishing": "Fishing",
+        "cooking": "Cooking",
+        "crafting": "Crafting",
+        "shopEconomy": "Shop",
+        "petCare": "Pet Care",
+        "activityStep": "Next Activity Step",
+        "manual": "Manual",
+        "auto": "Automatic",
+        "rpgReferences": "RPG References",
+        "questComplete": "Quest Complete",
+        "guideLine": "Welcome! Explore and help our village.",
+        "storyLine": "The academy guide invites you to solve a puzzle.",
+        "storyEnd": "You solved the academy puzzle.",
+        "lanWarning": "Use only on a trusted local Wi-Fi network. Keep this screen open on the host."
+      },
+      "es": {
+        "title": "Aventura en la mazmorra",
+        "gather": "Recolectar o Cosechar",
+        "craft": "Fabricar Herramienta",
+        "equip": "Equipar / Desequipar",
+        "consume": "Comer",
+        "buy": "Comprar Comida",
+        "sell": "Vender Madera",
+        "talk": "Hablar con Guía",
+        "assist": "Ayuda del Compañero",
+        "attack": "Atacar",
+        "defend": "Defender",
+        "wait": "Avanzar Día",
+        "jump": "Saltar",
+        "portal": "Entrar / Salir",
+        "startPuzzle": "Iniciar Rompecabezas",
+        "solvePuzzle": "Resolver Rompecabezas",
+        "cancelPuzzle": "Cancelar Rompecabezas",
+        "health": "Salud",
+        "energy": "Energía",
+        "level": "Nivel",
+        "xp": "XP",
+        "quest": "Misión",
+        "inventory": "Inventario",
+        "relationship": "Amistad",
+        "day": "Día",
+        "region": "Región",
+        "enemy": "Enemigo",
+        "save": "Guardar",
+        "load": "Cargar",
+        "reset": "Reiniciar",
+        "pause": "Pausar",
+        "resume": "Continuar",
+        "north": "Arriba",
+        "south": "Abajo",
+        "east": "Derecha",
+        "west": "Izquierda",
+        "error": "Acción no disponible o fallida",
+        "npc": "Guía",
+        "guide": "Guía Disponible",
+        "puzzle": "Rompecabezas",
+        "status": "Estado",
+        "host": "Alojar",
+        "join": "Unirse",
+        "leave": "Salir",
+        "address": "Dirección del Anfitrión",
+        "code": "Código de Acceso",
+        "coop": "Sesión Cooperativa",
+        "resource": "Recurso",
+        "wood": "Madera",
+        "food": "Comida",
+        "tool": "Herramienta",
+        "coin": "Moneda",
+        "ally": "Compañero",
+        "intro": "Explora la región, completa la misión y guarda tu progreso.",
+        "farming": "Agricultura",
+        "fishing": "Pesca",
+        "cooking": "Cocina",
+        "crafting": "Artesanía",
+        "shopEconomy": "Tienda",
+        "petCare": "Cuidado de Mascotas",
+        "activityStep": "Siguiente Paso",
+        "manual": "Manual",
+        "auto": "Automático",
+        "rpgReferences": "Referencias RPG",
+        "questComplete": "Misión Completa",
+        "guideLine": "¡Bienvenido! Explora y ayuda a nuestra aldea.",
+        "storyLine": "La guía de la academia te invita a resolver un rompecabezas.",
+        "storyEnd": "Resolviste el rompecabezas de la academia.",
+        "lanWarning": "Usa solo una red Wi-Fi local de confianza. Mantén abierta esta pantalla en el anfitrión."
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "world": {
+      "schemaVersion": 1,
+      "id": "rpg.forest_expedition",
+      "combatMode": "realTime",
+      "startRegion": "rpg.forest_expedition.entry",
+      "regions": [
+        {
+          "id": "rpg.forest_expedition.entry",
+          "perspective": "topDown",
+          "width": 6,
+          "height": 5,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                1,
+                0
+              ],
+              "destination": "rpg.forest_expedition.interior",
+              "arrival": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rpg.forest_expedition.interior",
+          "perspective": "topDown",
+          "width": 4,
+          "height": 4,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                0,
+                0
+              ],
+              "destination": "rpg.forest_expedition.entry",
+              "arrival": [
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "localization": {
+        "en": {
+          "title": "Forest Expedition"
+        },
+        "es": {
+          "title": "Expedición al bosque"
+        }
+      }
+    },
+    "activity": "rpg.gathering",
+    "goal": 1,
+    "enemyHealth": 9,
+    "enemyDamage": 1,
+    "classId": "rpg.scout",
+    "cooperative": false,
+    "narrative": false,
+    "labels": {
+      "en": {
+        "title": "Forest Expedition",
+        "gather": "Gather or Harvest",
+        "craft": "Craft Tool",
+        "equip": "Equip / Unequip",
+        "consume": "Eat",
+        "buy": "Buy Food",
+        "sell": "Sell Wood",
+        "talk": "Talk to Guide",
+        "assist": "Companion Help",
+        "attack": "Attack",
+        "defend": "Defend",
+        "wait": "Advance Day",
+        "jump": "Jump",
+        "portal": "Enter / Exit",
+        "startPuzzle": "Start Puzzle",
+        "solvePuzzle": "Solve Puzzle",
+        "cancelPuzzle": "Cancel Puzzle",
+        "health": "Health",
+        "energy": "Energy",
+        "level": "Level",
+        "xp": "XP",
+        "quest": "Quest",
+        "inventory": "Inventory",
+        "relationship": "Friendship",
+        "day": "Day",
+        "region": "Region",
+        "enemy": "Enemy",
+        "save": "Save",
+        "load": "Load",
+        "reset": "Start Over",
+        "pause": "Pause",
+        "resume": "Resume",
+        "north": "Up",
+        "south": "Down",
+        "east": "Right",
+        "west": "Left",
+        "error": "Action unavailable or failed",
+        "npc": "Guide",
+        "guide": "Guide Available",
+        "puzzle": "Puzzle",
+        "status": "Status",
+        "host": "Host",
+        "join": "Join",
+        "leave": "Leave",
+        "address": "Host Address",
+        "code": "Join Code",
+        "coop": "Cooperative Session",
+        "resource": "Resource",
+        "wood": "Wood",
+        "food": "Food",
+        "tool": "Tool",
+        "coin": "Coin",
+        "ally": "Companion",
+        "intro": "Explore the region, complete the quest and save your progress.",
+        "farming": "Farming",
+        "fishing": "Fishing",
+        "cooking": "Cooking",
+        "crafting": "Crafting",
+        "shopEconomy": "Shop",
+        "petCare": "Pet Care",
+        "activityStep": "Next Activity Step",
+        "manual": "Manual",
+        "auto": "Automatic",
+        "rpgReferences": "RPG References",
+        "questComplete": "Quest Complete",
+        "guideLine": "Welcome! Explore and help our village.",
+        "storyLine": "The academy guide invites you to solve a puzzle.",
+        "storyEnd": "You solved the academy puzzle.",
+        "lanWarning": "Use only on a trusted local Wi-Fi network. Keep this screen open on the host."
+      },
+      "es": {
+        "title": "Expedición al bosque",
+        "gather": "Recolectar o Cosechar",
+        "craft": "Fabricar Herramienta",
+        "equip": "Equipar / Desequipar",
+        "consume": "Comer",
+        "buy": "Comprar Comida",
+        "sell": "Vender Madera",
+        "talk": "Hablar con Guía",
+        "assist": "Ayuda del Compañero",
+        "attack": "Atacar",
+        "defend": "Defender",
+        "wait": "Avanzar Día",
+        "jump": "Saltar",
+        "portal": "Entrar / Salir",
+        "startPuzzle": "Iniciar Rompecabezas",
+        "solvePuzzle": "Resolver Rompecabezas",
+        "cancelPuzzle": "Cancelar Rompecabezas",
+        "health": "Salud",
+        "energy": "Energía",
+        "level": "Nivel",
+        "xp": "XP",
+        "quest": "Misión",
+        "inventory": "Inventario",
+        "relationship": "Amistad",
+        "day": "Día",
+        "region": "Región",
+        "enemy": "Enemigo",
+        "save": "Guardar",
+        "load": "Cargar",
+        "reset": "Reiniciar",
+        "pause": "Pausar",
+        "resume": "Continuar",
+        "north": "Arriba",
+        "south": "Abajo",
+        "east": "Derecha",
+        "west": "Izquierda",
+        "error": "Acción no disponible o fallida",
+        "npc": "Guía",
+        "guide": "Guía Disponible",
+        "puzzle": "Rompecabezas",
+        "status": "Estado",
+        "host": "Alojar",
+        "join": "Unirse",
+        "leave": "Salir",
+        "address": "Dirección del Anfitrión",
+        "code": "Código de Acceso",
+        "coop": "Sesión Cooperativa",
+        "resource": "Recurso",
+        "wood": "Madera",
+        "food": "Comida",
+        "tool": "Herramienta",
+        "coin": "Moneda",
+        "ally": "Compañero",
+        "intro": "Explora la región, completa la misión y guarda tu progreso.",
+        "farming": "Agricultura",
+        "fishing": "Pesca",
+        "cooking": "Cocina",
+        "crafting": "Artesanía",
+        "shopEconomy": "Tienda",
+        "petCare": "Cuidado de Mascotas",
+        "activityStep": "Siguiente Paso",
+        "manual": "Manual",
+        "auto": "Automático",
+        "rpgReferences": "Referencias RPG",
+        "questComplete": "Misión Completa",
+        "guideLine": "¡Bienvenido! Explora y ayuda a nuestra aldea.",
+        "storyLine": "La guía de la academia te invita a resolver un rompecabezas.",
+        "storyEnd": "Resolviste el rompecabezas de la academia.",
+        "lanWarning": "Usa solo una red Wi-Fi local de confianza. Mantén abierta esta pantalla en el anfitrión."
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "world": {
+      "schemaVersion": 1,
+      "id": "rpg.mountain_passage",
+      "combatMode": "peaceful",
+      "startRegion": "rpg.mountain_passage.entry",
+      "regions": [
+        {
+          "id": "rpg.mountain_passage.entry",
+          "perspective": "sideView",
+          "width": 6,
+          "height": 5,
+          "spawn": [
+            0,
+            4
+          ],
+          "blocked": [
+            [
+              2,
+              1
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                1,
+                4
+              ],
+              "destination": "rpg.mountain_passage.interior",
+              "arrival": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rpg.mountain_passage.interior",
+          "perspective": "sideView",
+          "width": 4,
+          "height": 4,
+          "spawn": [
+            0,
+            3
+          ],
+          "blocked": [
+            [
+              2,
+              1
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                0,
+                3
+              ],
+              "destination": "rpg.mountain_passage.entry",
+              "arrival": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "localization": {
+        "en": {
+          "title": "Mountain Passage"
+        },
+        "es": {
+          "title": "Paso de montaña"
+        }
+      }
+    },
+    "activity": "rpg.exploration",
+    "goal": 2,
+    "enemyHealth": 0,
+    "enemyDamage": 0,
+    "classId": "rpg.scout",
+    "cooperative": false,
+    "narrative": false,
+    "labels": {
+      "en": {
+        "title": "Mountain Passage",
+        "gather": "Gather or Harvest",
+        "craft": "Craft Tool",
+        "equip": "Equip / Unequip",
+        "consume": "Eat",
+        "buy": "Buy Food",
+        "sell": "Sell Wood",
+        "talk": "Talk to Guide",
+        "assist": "Companion Help",
+        "attack": "Attack",
+        "defend": "Defend",
+        "wait": "Advance Day",
+        "jump": "Jump",
+        "portal": "Enter / Exit",
+        "startPuzzle": "Start Puzzle",
+        "solvePuzzle": "Solve Puzzle",
+        "cancelPuzzle": "Cancel Puzzle",
+        "health": "Health",
+        "energy": "Energy",
+        "level": "Level",
+        "xp": "XP",
+        "quest": "Quest",
+        "inventory": "Inventory",
+        "relationship": "Friendship",
+        "day": "Day",
+        "region": "Region",
+        "enemy": "Enemy",
+        "save": "Save",
+        "load": "Load",
+        "reset": "Start Over",
+        "pause": "Pause",
+        "resume": "Resume",
+        "north": "Up",
+        "south": "Down",
+        "east": "Right",
+        "west": "Left",
+        "error": "Action unavailable or failed",
+        "npc": "Guide",
+        "guide": "Guide Available",
+        "puzzle": "Puzzle",
+        "status": "Status",
+        "host": "Host",
+        "join": "Join",
+        "leave": "Leave",
+        "address": "Host Address",
+        "code": "Join Code",
+        "coop": "Cooperative Session",
+        "resource": "Resource",
+        "wood": "Wood",
+        "food": "Food",
+        "tool": "Tool",
+        "coin": "Coin",
+        "ally": "Companion",
+        "intro": "Explore the region, complete the quest and save your progress.",
+        "farming": "Farming",
+        "fishing": "Fishing",
+        "cooking": "Cooking",
+        "crafting": "Crafting",
+        "shopEconomy": "Shop",
+        "petCare": "Pet Care",
+        "activityStep": "Next Activity Step",
+        "manual": "Manual",
+        "auto": "Automatic",
+        "rpgReferences": "RPG References",
+        "questComplete": "Quest Complete",
+        "guideLine": "Welcome! Explore and help our village.",
+        "storyLine": "The academy guide invites you to solve a puzzle.",
+        "storyEnd": "You solved the academy puzzle.",
+        "lanWarning": "Use only on a trusted local Wi-Fi network. Keep this screen open on the host."
+      },
+      "es": {
+        "title": "Paso de montaña",
+        "gather": "Recolectar o Cosechar",
+        "craft": "Fabricar Herramienta",
+        "equip": "Equipar / Desequipar",
+        "consume": "Comer",
+        "buy": "Comprar Comida",
+        "sell": "Vender Madera",
+        "talk": "Hablar con Guía",
+        "assist": "Ayuda del Compañero",
+        "attack": "Atacar",
+        "defend": "Defender",
+        "wait": "Avanzar Día",
+        "jump": "Saltar",
+        "portal": "Entrar / Salir",
+        "startPuzzle": "Iniciar Rompecabezas",
+        "solvePuzzle": "Resolver Rompecabezas",
+        "cancelPuzzle": "Cancelar Rompecabezas",
+        "health": "Salud",
+        "energy": "Energía",
+        "level": "Nivel",
+        "xp": "XP",
+        "quest": "Misión",
+        "inventory": "Inventario",
+        "relationship": "Amistad",
+        "day": "Día",
+        "region": "Región",
+        "enemy": "Enemigo",
+        "save": "Guardar",
+        "load": "Cargar",
+        "reset": "Reiniciar",
+        "pause": "Pausar",
+        "resume": "Continuar",
+        "north": "Arriba",
+        "south": "Abajo",
+        "east": "Derecha",
+        "west": "Izquierda",
+        "error": "Acción no disponible o fallida",
+        "npc": "Guía",
+        "guide": "Guía Disponible",
+        "puzzle": "Rompecabezas",
+        "status": "Estado",
+        "host": "Alojar",
+        "join": "Unirse",
+        "leave": "Salir",
+        "address": "Dirección del Anfitrión",
+        "code": "Código de Acceso",
+        "coop": "Sesión Cooperativa",
+        "resource": "Recurso",
+        "wood": "Madera",
+        "food": "Comida",
+        "tool": "Herramienta",
+        "coin": "Moneda",
+        "ally": "Compañero",
+        "intro": "Explora la región, completa la misión y guarda tu progreso.",
+        "farming": "Agricultura",
+        "fishing": "Pesca",
+        "cooking": "Cocina",
+        "crafting": "Artesanía",
+        "shopEconomy": "Tienda",
+        "petCare": "Cuidado de Mascotas",
+        "activityStep": "Siguiente Paso",
+        "manual": "Manual",
+        "auto": "Automático",
+        "rpgReferences": "Referencias RPG",
+        "questComplete": "Misión Completa",
+        "guideLine": "¡Bienvenido! Explora y ayuda a nuestra aldea.",
+        "storyLine": "La guía de la academia te invita a resolver un rompecabezas.",
+        "storyEnd": "Resolviste el rompecabezas de la academia.",
+        "lanWarning": "Usa solo una red Wi-Fi local de confianza. Mantén abierta esta pantalla en el anfitrión."
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "world": {
+      "schemaVersion": 1,
+      "id": "rpg.enchanted_academy",
+      "combatMode": "peaceful",
+      "startRegion": "rpg.enchanted_academy.entry",
+      "regions": [
+        {
+          "id": "rpg.enchanted_academy.entry",
+          "perspective": "topDown",
+          "width": 6,
+          "height": 5,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                1,
+                0
+              ],
+              "destination": "rpg.enchanted_academy.interior",
+              "arrival": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rpg.enchanted_academy.interior",
+          "perspective": "topDown",
+          "width": 4,
+          "height": 4,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                0,
+                0
+              ],
+              "destination": "rpg.enchanted_academy.entry",
+              "arrival": [
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "localization": {
+        "en": {
+          "title": "Enchanted Academy"
+        },
+        "es": {
+          "title": "Academia encantada"
+        }
+      }
+    },
+    "activity": "rpg.study",
+    "goal": 1,
+    "enemyHealth": 0,
+    "enemyDamage": 0,
+    "classId": "rpg.scholar",
+    "cooperative": false,
+    "narrative": true,
+    "labels": {
+      "en": {
+        "title": "Enchanted Academy",
+        "gather": "Gather or Harvest",
+        "craft": "Craft Tool",
+        "equip": "Equip / Unequip",
+        "consume": "Eat",
+        "buy": "Buy Food",
+        "sell": "Sell Wood",
+        "talk": "Talk to Guide",
+        "assist": "Companion Help",
+        "attack": "Attack",
+        "defend": "Defend",
+        "wait": "Advance Day",
+        "jump": "Jump",
+        "portal": "Enter / Exit",
+        "startPuzzle": "Start Puzzle",
+        "solvePuzzle": "Solve Puzzle",
+        "cancelPuzzle": "Cancel Puzzle",
+        "health": "Health",
+        "energy": "Energy",
+        "level": "Level",
+        "xp": "XP",
+        "quest": "Quest",
+        "inventory": "Inventory",
+        "relationship": "Friendship",
+        "day": "Day",
+        "region": "Region",
+        "enemy": "Enemy",
+        "save": "Save",
+        "load": "Load",
+        "reset": "Start Over",
+        "pause": "Pause",
+        "resume": "Resume",
+        "north": "Up",
+        "south": "Down",
+        "east": "Right",
+        "west": "Left",
+        "error": "Action unavailable or failed",
+        "npc": "Guide",
+        "guide": "Guide Available",
+        "puzzle": "Puzzle",
+        "status": "Status",
+        "host": "Host",
+        "join": "Join",
+        "leave": "Leave",
+        "address": "Host Address",
+        "code": "Join Code",
+        "coop": "Cooperative Session",
+        "resource": "Resource",
+        "wood": "Wood",
+        "food": "Food",
+        "tool": "Tool",
+        "coin": "Coin",
+        "ally": "Companion",
+        "intro": "Explore the region, complete the quest and save your progress.",
+        "farming": "Farming",
+        "fishing": "Fishing",
+        "cooking": "Cooking",
+        "crafting": "Crafting",
+        "shopEconomy": "Shop",
+        "petCare": "Pet Care",
+        "activityStep": "Next Activity Step",
+        "manual": "Manual",
+        "auto": "Automatic",
+        "rpgReferences": "RPG References",
+        "questComplete": "Quest Complete",
+        "guideLine": "Welcome! Explore and help our village.",
+        "storyLine": "The academy guide invites you to solve a puzzle.",
+        "storyEnd": "You solved the academy puzzle.",
+        "lanWarning": "Use only on a trusted local Wi-Fi network. Keep this screen open on the host."
+      },
+      "es": {
+        "title": "Academia encantada",
+        "gather": "Recolectar o Cosechar",
+        "craft": "Fabricar Herramienta",
+        "equip": "Equipar / Desequipar",
+        "consume": "Comer",
+        "buy": "Comprar Comida",
+        "sell": "Vender Madera",
+        "talk": "Hablar con Guía",
+        "assist": "Ayuda del Compañero",
+        "attack": "Atacar",
+        "defend": "Defender",
+        "wait": "Avanzar Día",
+        "jump": "Saltar",
+        "portal": "Entrar / Salir",
+        "startPuzzle": "Iniciar Rompecabezas",
+        "solvePuzzle": "Resolver Rompecabezas",
+        "cancelPuzzle": "Cancelar Rompecabezas",
+        "health": "Salud",
+        "energy": "Energía",
+        "level": "Nivel",
+        "xp": "XP",
+        "quest": "Misión",
+        "inventory": "Inventario",
+        "relationship": "Amistad",
+        "day": "Día",
+        "region": "Región",
+        "enemy": "Enemigo",
+        "save": "Guardar",
+        "load": "Cargar",
+        "reset": "Reiniciar",
+        "pause": "Pausar",
+        "resume": "Continuar",
+        "north": "Arriba",
+        "south": "Abajo",
+        "east": "Derecha",
+        "west": "Izquierda",
+        "error": "Acción no disponible o fallida",
+        "npc": "Guía",
+        "guide": "Guía Disponible",
+        "puzzle": "Rompecabezas",
+        "status": "Estado",
+        "host": "Alojar",
+        "join": "Unirse",
+        "leave": "Salir",
+        "address": "Dirección del Anfitrión",
+        "code": "Código de Acceso",
+        "coop": "Sesión Cooperativa",
+        "resource": "Recurso",
+        "wood": "Madera",
+        "food": "Comida",
+        "tool": "Herramienta",
+        "coin": "Moneda",
+        "ally": "Compañero",
+        "intro": "Explora la región, completa la misión y guarda tu progreso.",
+        "farming": "Agricultura",
+        "fishing": "Pesca",
+        "cooking": "Cocina",
+        "crafting": "Artesanía",
+        "shopEconomy": "Tienda",
+        "petCare": "Cuidado de Mascotas",
+        "activityStep": "Siguiente Paso",
+        "manual": "Manual",
+        "auto": "Automático",
+        "rpgReferences": "Referencias RPG",
+        "questComplete": "Misión Completa",
+        "guideLine": "¡Bienvenido! Explora y ayuda a nuestra aldea.",
+        "storyLine": "La guía de la academia te invita a resolver un rompecabezas.",
+        "storyEnd": "Resolviste el rompecabezas de la academia.",
+        "lanWarning": "Usa solo una red Wi-Fi local de confianza. Mantén abierta esta pantalla en el anfitrión."
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "world": {
+      "schemaVersion": 1,
+      "id": "rpg.cooperative_expedition",
+      "combatMode": "peaceful",
+      "startRegion": "rpg.cooperative_expedition.entry",
+      "regions": [
+        {
+          "id": "rpg.cooperative_expedition.entry",
+          "perspective": "topDown",
+          "width": 6,
+          "height": 5,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                1,
+                0
+              ],
+              "destination": "rpg.cooperative_expedition.interior",
+              "arrival": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rpg.cooperative_expedition.interior",
+          "perspective": "topDown",
+          "width": 4,
+          "height": 4,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                0,
+                0
+              ],
+              "destination": "rpg.cooperative_expedition.entry",
+              "arrival": [
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "localization": {
+        "en": {
+          "title": "Cooperative Expedition"
+        },
+        "es": {
+          "title": "Expedición cooperativa"
+        }
+      }
+    },
+    "activity": "rpg.gathering",
+    "goal": 3,
+    "enemyHealth": 0,
+    "enemyDamage": 0,
+    "classId": "rpg.keeper",
+    "cooperative": true,
+    "narrative": false,
+    "labels": {
+      "en": {
+        "title": "Cooperative Expedition",
+        "gather": "Gather or Harvest",
+        "craft": "Craft Tool",
+        "equip": "Equip / Unequip",
+        "consume": "Eat",
+        "buy": "Buy Food",
+        "sell": "Sell Wood",
+        "talk": "Talk to Guide",
+        "assist": "Companion Help",
+        "attack": "Attack",
+        "defend": "Defend",
+        "wait": "Advance Day",
+        "jump": "Jump",
+        "portal": "Enter / Exit",
+        "startPuzzle": "Start Puzzle",
+        "solvePuzzle": "Solve Puzzle",
+        "cancelPuzzle": "Cancel Puzzle",
+        "health": "Health",
+        "energy": "Energy",
+        "level": "Level",
+        "xp": "XP",
+        "quest": "Quest",
+        "inventory": "Inventory",
+        "relationship": "Friendship",
+        "day": "Day",
+        "region": "Region",
+        "enemy": "Enemy",
+        "save": "Save",
+        "load": "Load",
+        "reset": "Start Over",
+        "pause": "Pause",
+        "resume": "Resume",
+        "north": "Up",
+        "south": "Down",
+        "east": "Right",
+        "west": "Left",
+        "error": "Action unavailable or failed",
+        "npc": "Guide",
+        "guide": "Guide Available",
+        "puzzle": "Puzzle",
+        "status": "Status",
+        "host": "Host",
+        "join": "Join",
+        "leave": "Leave",
+        "address": "Host Address",
+        "code": "Join Code",
+        "coop": "Cooperative Session",
+        "resource": "Resource",
+        "wood": "Wood",
+        "food": "Food",
+        "tool": "Tool",
+        "coin": "Coin",
+        "ally": "Companion",
+        "intro": "Explore the region, complete the quest and save your progress.",
+        "farming": "Farming",
+        "fishing": "Fishing",
+        "cooking": "Cooking",
+        "crafting": "Crafting",
+        "shopEconomy": "Shop",
+        "petCare": "Pet Care",
+        "activityStep": "Next Activity Step",
+        "manual": "Manual",
+        "auto": "Automatic",
+        "rpgReferences": "RPG References",
+        "questComplete": "Quest Complete",
+        "guideLine": "Welcome! Explore and help our village.",
+        "storyLine": "The academy guide invites you to solve a puzzle.",
+        "storyEnd": "You solved the academy puzzle.",
+        "lanWarning": "Use only on a trusted local Wi-Fi network. Keep this screen open on the host."
+      },
+      "es": {
+        "title": "Expedición cooperativa",
+        "gather": "Recolectar o Cosechar",
+        "craft": "Fabricar Herramienta",
+        "equip": "Equipar / Desequipar",
+        "consume": "Comer",
+        "buy": "Comprar Comida",
+        "sell": "Vender Madera",
+        "talk": "Hablar con Guía",
+        "assist": "Ayuda del Compañero",
+        "attack": "Atacar",
+        "defend": "Defender",
+        "wait": "Avanzar Día",
+        "jump": "Saltar",
+        "portal": "Entrar / Salir",
+        "startPuzzle": "Iniciar Rompecabezas",
+        "solvePuzzle": "Resolver Rompecabezas",
+        "cancelPuzzle": "Cancelar Rompecabezas",
+        "health": "Salud",
+        "energy": "Energía",
+        "level": "Nivel",
+        "xp": "XP",
+        "quest": "Misión",
+        "inventory": "Inventario",
+        "relationship": "Amistad",
+        "day": "Día",
+        "region": "Región",
+        "enemy": "Enemigo",
+        "save": "Guardar",
+        "load": "Cargar",
+        "reset": "Reiniciar",
+        "pause": "Pausar",
+        "resume": "Continuar",
+        "north": "Arriba",
+        "south": "Abajo",
+        "east": "Derecha",
+        "west": "Izquierda",
+        "error": "Acción no disponible o fallida",
+        "npc": "Guía",
+        "guide": "Guía Disponible",
+        "puzzle": "Rompecabezas",
+        "status": "Estado",
+        "host": "Alojar",
+        "join": "Unirse",
+        "leave": "Salir",
+        "address": "Dirección del Anfitrión",
+        "code": "Código de Acceso",
+        "coop": "Sesión Cooperativa",
+        "resource": "Recurso",
+        "wood": "Madera",
+        "food": "Comida",
+        "tool": "Herramienta",
+        "coin": "Moneda",
+        "ally": "Compañero",
+        "intro": "Explora la región, completa la misión y guarda tu progreso.",
+        "farming": "Agricultura",
+        "fishing": "Pesca",
+        "cooking": "Cocina",
+        "crafting": "Artesanía",
+        "shopEconomy": "Tienda",
+        "petCare": "Cuidado de Mascotas",
+        "activityStep": "Siguiente Paso",
+        "manual": "Manual",
+        "auto": "Automático",
+        "rpgReferences": "Referencias RPG",
+        "questComplete": "Misión Completa",
+        "guideLine": "¡Bienvenido! Explora y ayuda a nuestra aldea.",
+        "storyLine": "La guía de la academia te invita a resolver un rompecabezas.",
+        "storyEnd": "Resolviste el rompecabezas de la academia.",
+        "lanWarning": "Usa solo una red Wi-Fi local de confianza. Mantén abierta esta pantalla en el anfitrión."
+      }
+    }
+  }
+]
