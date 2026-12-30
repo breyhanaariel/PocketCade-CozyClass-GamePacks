@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "rpg.cooperative_expedition",
+  "combatMode": "peaceful",
+  "startRegion": "rpg.cooperative_expedition.entry",
+  "regions": [
+    {
+      "id": "rpg.cooperative_expedition.entry",
+      "perspective": "topDown",
+      "width": 6,
+      "height": 5,
+      "spawn": [
+        0,
+        0
+      ],
+      "blocked": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "portals": [
+        {
+          "source": [
+            1,
+            0
+          ],
+          "destination": "rpg.cooperative_expedition.interior",
+          "arrival": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rpg.cooperative_expedition.interior",
+      "perspective": "topDown",
+      "width": 4,
+      "height": 4,
+      "spawn": [
+        0,
+        0
+      ],
+      "blocked": [
+        [
+          2,
+          2
+        ]
+      ],
+      "portals": [
+        {
+          "source": [
+            0,
+            0
+          ],
+          "destination": "rpg.cooperative_expedition.entry",
+          "arrival": [
+            1,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "localization": {
+    "en": {
+      "title": "Cooperative Expedition"
+    },
+    "es": {
+      "title": "Expedición cooperativa"
+    }
+  }
+}

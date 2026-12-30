@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "rpg.dungeon_adventure",
+  "combatMode": "turnBased",
+  "startRegion": "rpg.dungeon_adventure.entry",
+  "regions": [
+    {
+      "id": "rpg.dungeon_adventure.entry",
+      "perspective": "topDown",
+      "width": 6,
+      "height": 5,
+      "spawn": [
+        0,
+        0
+      ],
+      "blocked": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "portals": [
+        {
+          "source": [
+            1,
+            0
+          ],
+          "destination": "rpg.dungeon_adventure.interior",
+          "arrival": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rpg.dungeon_adventure.interior",
+      "perspective": "topDown",
+      "width": 4,
+      "height": 4,
+      "spawn": [
+        0,
+        0
+      ],
+      "blocked": [
+        [
+          2,
+          2
+        ]
+      ],
+      "portals": [
+        {
+          "source": [
+            0,
+            0
+          ],
+          "destination": "rpg.dungeon_adventure.entry",
+          "arrival": [
+            1,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "localization": {
+    "en": {
+      "title": "Dungeon Adventure"
+    },
+    "es": {
+      "title": "Aventura en la mazmorra"
+    }
+  }
+}
