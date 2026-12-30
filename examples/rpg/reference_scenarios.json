@@ -173,7 +173,47 @@
         "ready": "Ready",
         "className": "Keeper",
         "acceptQuest": "Accept Quest",
-        "declineQuest": "Decline Quest"
+        "declineQuest": "Decline Quest",
+        "journal": "Quest Journal",
+        "classes": "Character Classes",
+        "skills": "Class Skills",
+        "recipes": "Recipes",
+        "containers": "Containers",
+        "party": "Party",
+        "calendar": "World Events",
+        "interact": "Interact",
+        "recruit": "Recruit",
+        "dismiss": "Dismiss",
+        "learn": "Learn",
+        "choose": "Choose",
+        "complete": "Complete",
+        "locked": "Locked",
+        "inventoryItem": "Item",
+        "campChest": "Camp Chest",
+        "newGuide": "Camp Guide",
+        "firstSteps": "First Steps",
+        "foragerQuest": "Forager's Path",
+        "explorerQuest": "Explorer's Path",
+        "returnQuest": "Return to Camp",
+        "festival": "Daily Camp Gathering",
+        "lantern": "Lantern",
+        "tonic": "Tonic",
+        "lanternRecipe": "Make Lantern",
+        "tonicRecipe": "Brew Tonic",
+        "keeperClass": "Keeper",
+        "guardianClass": "Guardian",
+        "scoutClass": "Scout",
+        "scholarClass": "Scholar",
+        "mysticClass": "Mystic",
+        "classSkill": "Class Technique",
+        "advancedSkill": "Advanced Technique",
+        "advanceStory": "Continue Story",
+        "saveInfo": "Save Information",
+        "slotRevision": "Revision",
+        "savedDay": "Saved Day",
+        "reconnect": "Reconnect",
+        "releaseSeat": "Leave Session",
+        "sharedClock": "Shared Clock"
       },
       "es": {
         "title": "Aldea tranquila",
@@ -261,7 +301,299 @@
         "ready": "Listo",
         "className": "Guardián",
         "acceptQuest": "Aceptar Misión",
-        "declineQuest": "Rechazar Misión"
+        "declineQuest": "Rechazar Misión",
+        "journal": "Diario de Misiones",
+        "classes": "Clases de Personaje",
+        "skills": "Habilidades de Clase",
+        "recipes": "Recetas",
+        "containers": "Contenedores",
+        "party": "Grupo",
+        "calendar": "Eventos del Mundo",
+        "interact": "Interactuar",
+        "recruit": "Reclutar",
+        "dismiss": "Despedir",
+        "learn": "Aprender",
+        "choose": "Elegir",
+        "complete": "Completa",
+        "locked": "Bloqueada",
+        "inventoryItem": "Objeto",
+        "campChest": "Cofre del Campamento",
+        "newGuide": "Guía del Campamento",
+        "firstSteps": "Primeros Pasos",
+        "foragerQuest": "Camino del Recolector",
+        "explorerQuest": "Camino del Explorador",
+        "returnQuest": "Regreso al Campamento",
+        "festival": "Reunión Diaria del Campamento",
+        "lantern": "Linterna",
+        "tonic": "Tónico",
+        "lanternRecipe": "Crear Linterna",
+        "tonicRecipe": "Preparar Tónico",
+        "keeperClass": "Guardián",
+        "guardianClass": "Defensor",
+        "scoutClass": "Explorador",
+        "scholarClass": "Estudiante",
+        "mysticClass": "Místico",
+        "classSkill": "Técnica de Clase",
+        "advancedSkill": "Técnica Avanzada",
+        "advanceStory": "Continuar Historia",
+        "saveInfo": "Información de Guardado",
+        "slotRevision": "Revisión",
+        "savedDay": "Día Guardado",
+        "reconnect": "Reconectar",
+        "releaseSeat": "Salir de la Sesión",
+        "sharedClock": "Reloj Compartido"
+      }
+    },
+    "systems": {
+      "version": 1,
+      "classes": [
+        {
+          "id": "rpg.keeper",
+          "label": "keeperClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.guardian",
+          "label": "guardianClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scout",
+          "label": "scoutClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scholar",
+          "label": "scholarClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.mystic",
+          "label": "mysticClass",
+          "health": 16,
+          "energy": 14,
+          "attack": 4
+        }
+      ],
+      "skills": [
+        {
+          "id": "rpg.keeper.technique",
+          "label": "classSkill",
+          "class": "rpg.keeper",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.keeper.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.keeper",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.keeper.technique"
+        },
+        {
+          "id": "rpg.guardian.technique",
+          "label": "classSkill",
+          "class": "rpg.guardian",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.guardian.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.guardian",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.guardian.technique"
+        },
+        {
+          "id": "rpg.scout.technique",
+          "label": "classSkill",
+          "class": "rpg.scout",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scout.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scout",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scout.technique"
+        },
+        {
+          "id": "rpg.scholar.technique",
+          "label": "classSkill",
+          "class": "rpg.scholar",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scholar.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scholar",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scholar.technique"
+        },
+        {
+          "id": "rpg.mystic.technique",
+          "label": "classSkill",
+          "class": "rpg.mystic",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.mystic.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.mystic",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.mystic.technique"
+        }
+      ],
+      "items": [
+        {
+          "id": "rpg.wood",
+          "label": "wood",
+          "stack": 99999,
+          "kind": "material"
+        },
+        {
+          "id": "rpg.food",
+          "label": "food",
+          "stack": 99999,
+          "kind": "consumable",
+          "power": 4
+        },
+        {
+          "id": "rpg.tool",
+          "label": "tool",
+          "stack": 99999,
+          "kind": "equipment",
+          "power": 1
+        },
+        {
+          "id": "rpg.coin",
+          "label": "coin",
+          "stack": 99999,
+          "kind": "currency"
+        },
+        {
+          "id": "rpg.lantern",
+          "label": "lantern",
+          "stack": 4,
+          "kind": "equipment",
+          "power": 2
+        },
+        {
+          "id": "rpg.tonic",
+          "label": "tonic",
+          "stack": 10,
+          "kind": "consumable",
+          "power": 5
+        }
+      ],
+      "recipes": [
+        {
+          "id": "rpg.lantern_recipe",
+          "label": "lanternRecipe",
+          "inputs": {
+            "rpg.wood": 2
+          },
+          "output": "rpg.lantern",
+          "quantity": 1
+        },
+        {
+          "id": "rpg.tonic_recipe",
+          "label": "tonicRecipe",
+          "inputs": {
+            "rpg.food": 1,
+            "rpg.coin": 1
+          },
+          "output": "rpg.tonic",
+          "quantity": 1
+        }
+      ],
+      "npcs": [
+        {
+          "id": "rpg.camp_guide",
+          "label": "newGuide",
+          "region": "rpg.peaceful_village.entry",
+          "dayCell": [
+            1,
+            0
+          ],
+          "nightCell": [
+            5,
+            0
+          ],
+          "start": 0,
+          "end": 1080,
+          "friendship": 1,
+          "companion": true
+        }
+      ],
+      "quests": [
+        {
+          "id": "rpg.first_steps",
+          "label": "firstSteps",
+          "event": "move",
+          "goal": 1
+        },
+        {
+          "id": "rpg.forager_path",
+          "label": "foragerQuest",
+          "event": "craft",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.explorer_path",
+          "label": "explorerQuest",
+          "event": "portal",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.return_camp",
+          "label": "returnQuest",
+          "event": "interact",
+          "goal": 1,
+          "prerequisite": "rpg.explorer_path"
+        }
+      ],
+      "events": [
+        {
+          "id": "rpg.camp_gathering",
+          "label": "festival",
+          "minute": 0,
+          "prerequisite": "rpg.first_steps",
+          "repeat": true
+        }
+      ],
+      "containers": {
+        "rpg.camp_chest": 100
       }
     }
   },
@@ -439,7 +771,47 @@
         "ready": "Ready",
         "className": "Guardian",
         "acceptQuest": "Accept Quest",
-        "declineQuest": "Decline Quest"
+        "declineQuest": "Decline Quest",
+        "journal": "Quest Journal",
+        "classes": "Character Classes",
+        "skills": "Class Skills",
+        "recipes": "Recipes",
+        "containers": "Containers",
+        "party": "Party",
+        "calendar": "World Events",
+        "interact": "Interact",
+        "recruit": "Recruit",
+        "dismiss": "Dismiss",
+        "learn": "Learn",
+        "choose": "Choose",
+        "complete": "Complete",
+        "locked": "Locked",
+        "inventoryItem": "Item",
+        "campChest": "Camp Chest",
+        "newGuide": "Camp Guide",
+        "firstSteps": "First Steps",
+        "foragerQuest": "Forager's Path",
+        "explorerQuest": "Explorer's Path",
+        "returnQuest": "Return to Camp",
+        "festival": "Daily Camp Gathering",
+        "lantern": "Lantern",
+        "tonic": "Tonic",
+        "lanternRecipe": "Make Lantern",
+        "tonicRecipe": "Brew Tonic",
+        "keeperClass": "Keeper",
+        "guardianClass": "Guardian",
+        "scoutClass": "Scout",
+        "scholarClass": "Scholar",
+        "mysticClass": "Mystic",
+        "classSkill": "Class Technique",
+        "advancedSkill": "Advanced Technique",
+        "advanceStory": "Continue Story",
+        "saveInfo": "Save Information",
+        "slotRevision": "Revision",
+        "savedDay": "Saved Day",
+        "reconnect": "Reconnect",
+        "releaseSeat": "Leave Session",
+        "sharedClock": "Shared Clock"
       },
       "es": {
         "title": "Aventura en la mazmorra",
@@ -527,7 +899,299 @@
         "ready": "Listo",
         "className": "Defensor",
         "acceptQuest": "Aceptar Misión",
-        "declineQuest": "Rechazar Misión"
+        "declineQuest": "Rechazar Misión",
+        "journal": "Diario de Misiones",
+        "classes": "Clases de Personaje",
+        "skills": "Habilidades de Clase",
+        "recipes": "Recetas",
+        "containers": "Contenedores",
+        "party": "Grupo",
+        "calendar": "Eventos del Mundo",
+        "interact": "Interactuar",
+        "recruit": "Reclutar",
+        "dismiss": "Despedir",
+        "learn": "Aprender",
+        "choose": "Elegir",
+        "complete": "Completa",
+        "locked": "Bloqueada",
+        "inventoryItem": "Objeto",
+        "campChest": "Cofre del Campamento",
+        "newGuide": "Guía del Campamento",
+        "firstSteps": "Primeros Pasos",
+        "foragerQuest": "Camino del Recolector",
+        "explorerQuest": "Camino del Explorador",
+        "returnQuest": "Regreso al Campamento",
+        "festival": "Reunión Diaria del Campamento",
+        "lantern": "Linterna",
+        "tonic": "Tónico",
+        "lanternRecipe": "Crear Linterna",
+        "tonicRecipe": "Preparar Tónico",
+        "keeperClass": "Guardián",
+        "guardianClass": "Defensor",
+        "scoutClass": "Explorador",
+        "scholarClass": "Estudiante",
+        "mysticClass": "Místico",
+        "classSkill": "Técnica de Clase",
+        "advancedSkill": "Técnica Avanzada",
+        "advanceStory": "Continuar Historia",
+        "saveInfo": "Información de Guardado",
+        "slotRevision": "Revisión",
+        "savedDay": "Día Guardado",
+        "reconnect": "Reconectar",
+        "releaseSeat": "Salir de la Sesión",
+        "sharedClock": "Reloj Compartido"
+      }
+    },
+    "systems": {
+      "version": 1,
+      "classes": [
+        {
+          "id": "rpg.keeper",
+          "label": "keeperClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.guardian",
+          "label": "guardianClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scout",
+          "label": "scoutClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scholar",
+          "label": "scholarClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.mystic",
+          "label": "mysticClass",
+          "health": 16,
+          "energy": 14,
+          "attack": 4
+        }
+      ],
+      "skills": [
+        {
+          "id": "rpg.keeper.technique",
+          "label": "classSkill",
+          "class": "rpg.keeper",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.keeper.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.keeper",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.keeper.technique"
+        },
+        {
+          "id": "rpg.guardian.technique",
+          "label": "classSkill",
+          "class": "rpg.guardian",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.guardian.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.guardian",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.guardian.technique"
+        },
+        {
+          "id": "rpg.scout.technique",
+          "label": "classSkill",
+          "class": "rpg.scout",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scout.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scout",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scout.technique"
+        },
+        {
+          "id": "rpg.scholar.technique",
+          "label": "classSkill",
+          "class": "rpg.scholar",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scholar.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scholar",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scholar.technique"
+        },
+        {
+          "id": "rpg.mystic.technique",
+          "label": "classSkill",
+          "class": "rpg.mystic",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.mystic.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.mystic",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.mystic.technique"
+        }
+      ],
+      "items": [
+        {
+          "id": "rpg.wood",
+          "label": "wood",
+          "stack": 99999,
+          "kind": "material"
+        },
+        {
+          "id": "rpg.food",
+          "label": "food",
+          "stack": 99999,
+          "kind": "consumable",
+          "power": 4
+        },
+        {
+          "id": "rpg.tool",
+          "label": "tool",
+          "stack": 99999,
+          "kind": "equipment",
+          "power": 1
+        },
+        {
+          "id": "rpg.coin",
+          "label": "coin",
+          "stack": 99999,
+          "kind": "currency"
+        },
+        {
+          "id": "rpg.lantern",
+          "label": "lantern",
+          "stack": 4,
+          "kind": "equipment",
+          "power": 2
+        },
+        {
+          "id": "rpg.tonic",
+          "label": "tonic",
+          "stack": 10,
+          "kind": "consumable",
+          "power": 5
+        }
+      ],
+      "recipes": [
+        {
+          "id": "rpg.lantern_recipe",
+          "label": "lanternRecipe",
+          "inputs": {
+            "rpg.wood": 2
+          },
+          "output": "rpg.lantern",
+          "quantity": 1
+        },
+        {
+          "id": "rpg.tonic_recipe",
+          "label": "tonicRecipe",
+          "inputs": {
+            "rpg.food": 1,
+            "rpg.coin": 1
+          },
+          "output": "rpg.tonic",
+          "quantity": 1
+        }
+      ],
+      "npcs": [
+        {
+          "id": "rpg.camp_guide",
+          "label": "newGuide",
+          "region": "rpg.dungeon_adventure.entry",
+          "dayCell": [
+            1,
+            0
+          ],
+          "nightCell": [
+            5,
+            0
+          ],
+          "start": 0,
+          "end": 1080,
+          "friendship": 1,
+          "companion": true
+        }
+      ],
+      "quests": [
+        {
+          "id": "rpg.first_steps",
+          "label": "firstSteps",
+          "event": "move",
+          "goal": 1
+        },
+        {
+          "id": "rpg.forager_path",
+          "label": "foragerQuest",
+          "event": "craft",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.explorer_path",
+          "label": "explorerQuest",
+          "event": "portal",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.return_camp",
+          "label": "returnQuest",
+          "event": "interact",
+          "goal": 1,
+          "prerequisite": "rpg.explorer_path"
+        }
+      ],
+      "events": [
+        {
+          "id": "rpg.camp_gathering",
+          "label": "festival",
+          "minute": 0,
+          "prerequisite": "rpg.first_steps",
+          "repeat": true
+        }
+      ],
+      "containers": {
+        "rpg.camp_chest": 100
       }
     }
   },
@@ -705,7 +1369,47 @@
         "ready": "Ready",
         "className": "Scout",
         "acceptQuest": "Accept Quest",
-        "declineQuest": "Decline Quest"
+        "declineQuest": "Decline Quest",
+        "journal": "Quest Journal",
+        "classes": "Character Classes",
+        "skills": "Class Skills",
+        "recipes": "Recipes",
+        "containers": "Containers",
+        "party": "Party",
+        "calendar": "World Events",
+        "interact": "Interact",
+        "recruit": "Recruit",
+        "dismiss": "Dismiss",
+        "learn": "Learn",
+        "choose": "Choose",
+        "complete": "Complete",
+        "locked": "Locked",
+        "inventoryItem": "Item",
+        "campChest": "Camp Chest",
+        "newGuide": "Camp Guide",
+        "firstSteps": "First Steps",
+        "foragerQuest": "Forager's Path",
+        "explorerQuest": "Explorer's Path",
+        "returnQuest": "Return to Camp",
+        "festival": "Daily Camp Gathering",
+        "lantern": "Lantern",
+        "tonic": "Tonic",
+        "lanternRecipe": "Make Lantern",
+        "tonicRecipe": "Brew Tonic",
+        "keeperClass": "Keeper",
+        "guardianClass": "Guardian",
+        "scoutClass": "Scout",
+        "scholarClass": "Scholar",
+        "mysticClass": "Mystic",
+        "classSkill": "Class Technique",
+        "advancedSkill": "Advanced Technique",
+        "advanceStory": "Continue Story",
+        "saveInfo": "Save Information",
+        "slotRevision": "Revision",
+        "savedDay": "Saved Day",
+        "reconnect": "Reconnect",
+        "releaseSeat": "Leave Session",
+        "sharedClock": "Shared Clock"
       },
       "es": {
         "title": "Expedición al bosque",
@@ -793,7 +1497,299 @@
         "ready": "Listo",
         "className": "Explorador",
         "acceptQuest": "Aceptar Misión",
-        "declineQuest": "Rechazar Misión"
+        "declineQuest": "Rechazar Misión",
+        "journal": "Diario de Misiones",
+        "classes": "Clases de Personaje",
+        "skills": "Habilidades de Clase",
+        "recipes": "Recetas",
+        "containers": "Contenedores",
+        "party": "Grupo",
+        "calendar": "Eventos del Mundo",
+        "interact": "Interactuar",
+        "recruit": "Reclutar",
+        "dismiss": "Despedir",
+        "learn": "Aprender",
+        "choose": "Elegir",
+        "complete": "Completa",
+        "locked": "Bloqueada",
+        "inventoryItem": "Objeto",
+        "campChest": "Cofre del Campamento",
+        "newGuide": "Guía del Campamento",
+        "firstSteps": "Primeros Pasos",
+        "foragerQuest": "Camino del Recolector",
+        "explorerQuest": "Camino del Explorador",
+        "returnQuest": "Regreso al Campamento",
+        "festival": "Reunión Diaria del Campamento",
+        "lantern": "Linterna",
+        "tonic": "Tónico",
+        "lanternRecipe": "Crear Linterna",
+        "tonicRecipe": "Preparar Tónico",
+        "keeperClass": "Guardián",
+        "guardianClass": "Defensor",
+        "scoutClass": "Explorador",
+        "scholarClass": "Estudiante",
+        "mysticClass": "Místico",
+        "classSkill": "Técnica de Clase",
+        "advancedSkill": "Técnica Avanzada",
+        "advanceStory": "Continuar Historia",
+        "saveInfo": "Información de Guardado",
+        "slotRevision": "Revisión",
+        "savedDay": "Día Guardado",
+        "reconnect": "Reconectar",
+        "releaseSeat": "Salir de la Sesión",
+        "sharedClock": "Reloj Compartido"
+      }
+    },
+    "systems": {
+      "version": 1,
+      "classes": [
+        {
+          "id": "rpg.keeper",
+          "label": "keeperClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.guardian",
+          "label": "guardianClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scout",
+          "label": "scoutClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scholar",
+          "label": "scholarClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.mystic",
+          "label": "mysticClass",
+          "health": 16,
+          "energy": 14,
+          "attack": 4
+        }
+      ],
+      "skills": [
+        {
+          "id": "rpg.keeper.technique",
+          "label": "classSkill",
+          "class": "rpg.keeper",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.keeper.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.keeper",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.keeper.technique"
+        },
+        {
+          "id": "rpg.guardian.technique",
+          "label": "classSkill",
+          "class": "rpg.guardian",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.guardian.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.guardian",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.guardian.technique"
+        },
+        {
+          "id": "rpg.scout.technique",
+          "label": "classSkill",
+          "class": "rpg.scout",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scout.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scout",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scout.technique"
+        },
+        {
+          "id": "rpg.scholar.technique",
+          "label": "classSkill",
+          "class": "rpg.scholar",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scholar.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scholar",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scholar.technique"
+        },
+        {
+          "id": "rpg.mystic.technique",
+          "label": "classSkill",
+          "class": "rpg.mystic",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.mystic.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.mystic",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.mystic.technique"
+        }
+      ],
+      "items": [
+        {
+          "id": "rpg.wood",
+          "label": "wood",
+          "stack": 99999,
+          "kind": "material"
+        },
+        {
+          "id": "rpg.food",
+          "label": "food",
+          "stack": 99999,
+          "kind": "consumable",
+          "power": 4
+        },
+        {
+          "id": "rpg.tool",
+          "label": "tool",
+          "stack": 99999,
+          "kind": "equipment",
+          "power": 1
+        },
+        {
+          "id": "rpg.coin",
+          "label": "coin",
+          "stack": 99999,
+          "kind": "currency"
+        },
+        {
+          "id": "rpg.lantern",
+          "label": "lantern",
+          "stack": 4,
+          "kind": "equipment",
+          "power": 2
+        },
+        {
+          "id": "rpg.tonic",
+          "label": "tonic",
+          "stack": 10,
+          "kind": "consumable",
+          "power": 5
+        }
+      ],
+      "recipes": [
+        {
+          "id": "rpg.lantern_recipe",
+          "label": "lanternRecipe",
+          "inputs": {
+            "rpg.wood": 2
+          },
+          "output": "rpg.lantern",
+          "quantity": 1
+        },
+        {
+          "id": "rpg.tonic_recipe",
+          "label": "tonicRecipe",
+          "inputs": {
+            "rpg.food": 1,
+            "rpg.coin": 1
+          },
+          "output": "rpg.tonic",
+          "quantity": 1
+        }
+      ],
+      "npcs": [
+        {
+          "id": "rpg.camp_guide",
+          "label": "newGuide",
+          "region": "rpg.forest_expedition.entry",
+          "dayCell": [
+            1,
+            0
+          ],
+          "nightCell": [
+            5,
+            0
+          ],
+          "start": 0,
+          "end": 1080,
+          "friendship": 1,
+          "companion": true
+        }
+      ],
+      "quests": [
+        {
+          "id": "rpg.first_steps",
+          "label": "firstSteps",
+          "event": "move",
+          "goal": 1
+        },
+        {
+          "id": "rpg.forager_path",
+          "label": "foragerQuest",
+          "event": "craft",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.explorer_path",
+          "label": "explorerQuest",
+          "event": "portal",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.return_camp",
+          "label": "returnQuest",
+          "event": "interact",
+          "goal": 1,
+          "prerequisite": "rpg.explorer_path"
+        }
+      ],
+      "events": [
+        {
+          "id": "rpg.camp_gathering",
+          "label": "festival",
+          "minute": 0,
+          "prerequisite": "rpg.first_steps",
+          "repeat": true
+        }
+      ],
+      "containers": {
+        "rpg.camp_chest": 100
       }
     }
   },
@@ -967,7 +1963,47 @@
         "ready": "Ready",
         "className": "Scout",
         "acceptQuest": "Accept Quest",
-        "declineQuest": "Decline Quest"
+        "declineQuest": "Decline Quest",
+        "journal": "Quest Journal",
+        "classes": "Character Classes",
+        "skills": "Class Skills",
+        "recipes": "Recipes",
+        "containers": "Containers",
+        "party": "Party",
+        "calendar": "World Events",
+        "interact": "Interact",
+        "recruit": "Recruit",
+        "dismiss": "Dismiss",
+        "learn": "Learn",
+        "choose": "Choose",
+        "complete": "Complete",
+        "locked": "Locked",
+        "inventoryItem": "Item",
+        "campChest": "Camp Chest",
+        "newGuide": "Camp Guide",
+        "firstSteps": "First Steps",
+        "foragerQuest": "Forager's Path",
+        "explorerQuest": "Explorer's Path",
+        "returnQuest": "Return to Camp",
+        "festival": "Daily Camp Gathering",
+        "lantern": "Lantern",
+        "tonic": "Tonic",
+        "lanternRecipe": "Make Lantern",
+        "tonicRecipe": "Brew Tonic",
+        "keeperClass": "Keeper",
+        "guardianClass": "Guardian",
+        "scoutClass": "Scout",
+        "scholarClass": "Scholar",
+        "mysticClass": "Mystic",
+        "classSkill": "Class Technique",
+        "advancedSkill": "Advanced Technique",
+        "advanceStory": "Continue Story",
+        "saveInfo": "Save Information",
+        "slotRevision": "Revision",
+        "savedDay": "Saved Day",
+        "reconnect": "Reconnect",
+        "releaseSeat": "Leave Session",
+        "sharedClock": "Shared Clock"
       },
       "es": {
         "title": "Paso de montaña",
@@ -1055,7 +2091,299 @@
         "ready": "Listo",
         "className": "Explorador",
         "acceptQuest": "Aceptar Misión",
-        "declineQuest": "Rechazar Misión"
+        "declineQuest": "Rechazar Misión",
+        "journal": "Diario de Misiones",
+        "classes": "Clases de Personaje",
+        "skills": "Habilidades de Clase",
+        "recipes": "Recetas",
+        "containers": "Contenedores",
+        "party": "Grupo",
+        "calendar": "Eventos del Mundo",
+        "interact": "Interactuar",
+        "recruit": "Reclutar",
+        "dismiss": "Despedir",
+        "learn": "Aprender",
+        "choose": "Elegir",
+        "complete": "Completa",
+        "locked": "Bloqueada",
+        "inventoryItem": "Objeto",
+        "campChest": "Cofre del Campamento",
+        "newGuide": "Guía del Campamento",
+        "firstSteps": "Primeros Pasos",
+        "foragerQuest": "Camino del Recolector",
+        "explorerQuest": "Camino del Explorador",
+        "returnQuest": "Regreso al Campamento",
+        "festival": "Reunión Diaria del Campamento",
+        "lantern": "Linterna",
+        "tonic": "Tónico",
+        "lanternRecipe": "Crear Linterna",
+        "tonicRecipe": "Preparar Tónico",
+        "keeperClass": "Guardián",
+        "guardianClass": "Defensor",
+        "scoutClass": "Explorador",
+        "scholarClass": "Estudiante",
+        "mysticClass": "Místico",
+        "classSkill": "Técnica de Clase",
+        "advancedSkill": "Técnica Avanzada",
+        "advanceStory": "Continuar Historia",
+        "saveInfo": "Información de Guardado",
+        "slotRevision": "Revisión",
+        "savedDay": "Día Guardado",
+        "reconnect": "Reconectar",
+        "releaseSeat": "Salir de la Sesión",
+        "sharedClock": "Reloj Compartido"
+      }
+    },
+    "systems": {
+      "version": 1,
+      "classes": [
+        {
+          "id": "rpg.keeper",
+          "label": "keeperClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.guardian",
+          "label": "guardianClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scout",
+          "label": "scoutClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scholar",
+          "label": "scholarClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.mystic",
+          "label": "mysticClass",
+          "health": 16,
+          "energy": 14,
+          "attack": 4
+        }
+      ],
+      "skills": [
+        {
+          "id": "rpg.keeper.technique",
+          "label": "classSkill",
+          "class": "rpg.keeper",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.keeper.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.keeper",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.keeper.technique"
+        },
+        {
+          "id": "rpg.guardian.technique",
+          "label": "classSkill",
+          "class": "rpg.guardian",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.guardian.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.guardian",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.guardian.technique"
+        },
+        {
+          "id": "rpg.scout.technique",
+          "label": "classSkill",
+          "class": "rpg.scout",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scout.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scout",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scout.technique"
+        },
+        {
+          "id": "rpg.scholar.technique",
+          "label": "classSkill",
+          "class": "rpg.scholar",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scholar.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scholar",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scholar.technique"
+        },
+        {
+          "id": "rpg.mystic.technique",
+          "label": "classSkill",
+          "class": "rpg.mystic",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.mystic.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.mystic",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.mystic.technique"
+        }
+      ],
+      "items": [
+        {
+          "id": "rpg.wood",
+          "label": "wood",
+          "stack": 99999,
+          "kind": "material"
+        },
+        {
+          "id": "rpg.food",
+          "label": "food",
+          "stack": 99999,
+          "kind": "consumable",
+          "power": 4
+        },
+        {
+          "id": "rpg.tool",
+          "label": "tool",
+          "stack": 99999,
+          "kind": "equipment",
+          "power": 1
+        },
+        {
+          "id": "rpg.coin",
+          "label": "coin",
+          "stack": 99999,
+          "kind": "currency"
+        },
+        {
+          "id": "rpg.lantern",
+          "label": "lantern",
+          "stack": 4,
+          "kind": "equipment",
+          "power": 2
+        },
+        {
+          "id": "rpg.tonic",
+          "label": "tonic",
+          "stack": 10,
+          "kind": "consumable",
+          "power": 5
+        }
+      ],
+      "recipes": [
+        {
+          "id": "rpg.lantern_recipe",
+          "label": "lanternRecipe",
+          "inputs": {
+            "rpg.wood": 2
+          },
+          "output": "rpg.lantern",
+          "quantity": 1
+        },
+        {
+          "id": "rpg.tonic_recipe",
+          "label": "tonicRecipe",
+          "inputs": {
+            "rpg.food": 1,
+            "rpg.coin": 1
+          },
+          "output": "rpg.tonic",
+          "quantity": 1
+        }
+      ],
+      "npcs": [
+        {
+          "id": "rpg.camp_guide",
+          "label": "newGuide",
+          "region": "rpg.mountain_passage.entry",
+          "dayCell": [
+            1,
+            4
+          ],
+          "nightCell": [
+            5,
+            4
+          ],
+          "start": 0,
+          "end": 1080,
+          "friendship": 1,
+          "companion": true
+        }
+      ],
+      "quests": [
+        {
+          "id": "rpg.first_steps",
+          "label": "firstSteps",
+          "event": "move",
+          "goal": 1
+        },
+        {
+          "id": "rpg.forager_path",
+          "label": "foragerQuest",
+          "event": "craft",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.explorer_path",
+          "label": "explorerQuest",
+          "event": "portal",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.return_camp",
+          "label": "returnQuest",
+          "event": "interact",
+          "goal": 1,
+          "prerequisite": "rpg.explorer_path"
+        }
+      ],
+      "events": [
+        {
+          "id": "rpg.camp_gathering",
+          "label": "festival",
+          "minute": 0,
+          "prerequisite": "rpg.first_steps",
+          "repeat": true
+        }
+      ],
+      "containers": {
+        "rpg.camp_chest": 100
       }
     }
   },
@@ -1233,7 +2561,47 @@
         "ready": "Ready",
         "className": "Scholar",
         "acceptQuest": "Accept Quest",
-        "declineQuest": "Decline Quest"
+        "declineQuest": "Decline Quest",
+        "journal": "Quest Journal",
+        "classes": "Character Classes",
+        "skills": "Class Skills",
+        "recipes": "Recipes",
+        "containers": "Containers",
+        "party": "Party",
+        "calendar": "World Events",
+        "interact": "Interact",
+        "recruit": "Recruit",
+        "dismiss": "Dismiss",
+        "learn": "Learn",
+        "choose": "Choose",
+        "complete": "Complete",
+        "locked": "Locked",
+        "inventoryItem": "Item",
+        "campChest": "Camp Chest",
+        "newGuide": "Camp Guide",
+        "firstSteps": "First Steps",
+        "foragerQuest": "Forager's Path",
+        "explorerQuest": "Explorer's Path",
+        "returnQuest": "Return to Camp",
+        "festival": "Daily Camp Gathering",
+        "lantern": "Lantern",
+        "tonic": "Tonic",
+        "lanternRecipe": "Make Lantern",
+        "tonicRecipe": "Brew Tonic",
+        "keeperClass": "Keeper",
+        "guardianClass": "Guardian",
+        "scoutClass": "Scout",
+        "scholarClass": "Scholar",
+        "mysticClass": "Mystic",
+        "classSkill": "Class Technique",
+        "advancedSkill": "Advanced Technique",
+        "advanceStory": "Continue Story",
+        "saveInfo": "Save Information",
+        "slotRevision": "Revision",
+        "savedDay": "Saved Day",
+        "reconnect": "Reconnect",
+        "releaseSeat": "Leave Session",
+        "sharedClock": "Shared Clock"
       },
       "es": {
         "title": "Academia encantada",
@@ -1321,8 +2689,341 @@
         "ready": "Listo",
         "className": "Estudiante",
         "acceptQuest": "Aceptar Misión",
-        "declineQuest": "Rechazar Misión"
+        "declineQuest": "Rechazar Misión",
+        "journal": "Diario de Misiones",
+        "classes": "Clases de Personaje",
+        "skills": "Habilidades de Clase",
+        "recipes": "Recetas",
+        "containers": "Contenedores",
+        "party": "Grupo",
+        "calendar": "Eventos del Mundo",
+        "interact": "Interactuar",
+        "recruit": "Reclutar",
+        "dismiss": "Despedir",
+        "learn": "Aprender",
+        "choose": "Elegir",
+        "complete": "Completa",
+        "locked": "Bloqueada",
+        "inventoryItem": "Objeto",
+        "campChest": "Cofre del Campamento",
+        "newGuide": "Guía del Campamento",
+        "firstSteps": "Primeros Pasos",
+        "foragerQuest": "Camino del Recolector",
+        "explorerQuest": "Camino del Explorador",
+        "returnQuest": "Regreso al Campamento",
+        "festival": "Reunión Diaria del Campamento",
+        "lantern": "Linterna",
+        "tonic": "Tónico",
+        "lanternRecipe": "Crear Linterna",
+        "tonicRecipe": "Preparar Tónico",
+        "keeperClass": "Guardián",
+        "guardianClass": "Defensor",
+        "scoutClass": "Explorador",
+        "scholarClass": "Estudiante",
+        "mysticClass": "Místico",
+        "classSkill": "Técnica de Clase",
+        "advancedSkill": "Técnica Avanzada",
+        "advanceStory": "Continuar Historia",
+        "saveInfo": "Información de Guardado",
+        "slotRevision": "Revisión",
+        "savedDay": "Día Guardado",
+        "reconnect": "Reconectar",
+        "releaseSeat": "Salir de la Sesión",
+        "sharedClock": "Reloj Compartido"
       }
+    },
+    "systems": {
+      "version": 1,
+      "classes": [
+        {
+          "id": "rpg.keeper",
+          "label": "keeperClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.guardian",
+          "label": "guardianClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scout",
+          "label": "scoutClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scholar",
+          "label": "scholarClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.mystic",
+          "label": "mysticClass",
+          "health": 16,
+          "energy": 14,
+          "attack": 4
+        }
+      ],
+      "skills": [
+        {
+          "id": "rpg.keeper.technique",
+          "label": "classSkill",
+          "class": "rpg.keeper",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.keeper.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.keeper",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.keeper.technique"
+        },
+        {
+          "id": "rpg.guardian.technique",
+          "label": "classSkill",
+          "class": "rpg.guardian",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.guardian.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.guardian",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.guardian.technique"
+        },
+        {
+          "id": "rpg.scout.technique",
+          "label": "classSkill",
+          "class": "rpg.scout",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scout.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scout",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scout.technique"
+        },
+        {
+          "id": "rpg.scholar.technique",
+          "label": "classSkill",
+          "class": "rpg.scholar",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scholar.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scholar",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scholar.technique"
+        },
+        {
+          "id": "rpg.mystic.technique",
+          "label": "classSkill",
+          "class": "rpg.mystic",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.mystic.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.mystic",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.mystic.technique"
+        }
+      ],
+      "items": [
+        {
+          "id": "rpg.wood",
+          "label": "wood",
+          "stack": 99999,
+          "kind": "material"
+        },
+        {
+          "id": "rpg.food",
+          "label": "food",
+          "stack": 99999,
+          "kind": "consumable",
+          "power": 4
+        },
+        {
+          "id": "rpg.tool",
+          "label": "tool",
+          "stack": 99999,
+          "kind": "equipment",
+          "power": 1
+        },
+        {
+          "id": "rpg.coin",
+          "label": "coin",
+          "stack": 99999,
+          "kind": "currency"
+        },
+        {
+          "id": "rpg.lantern",
+          "label": "lantern",
+          "stack": 4,
+          "kind": "equipment",
+          "power": 2
+        },
+        {
+          "id": "rpg.tonic",
+          "label": "tonic",
+          "stack": 10,
+          "kind": "consumable",
+          "power": 5
+        }
+      ],
+      "recipes": [
+        {
+          "id": "rpg.lantern_recipe",
+          "label": "lanternRecipe",
+          "inputs": {
+            "rpg.wood": 2
+          },
+          "output": "rpg.lantern",
+          "quantity": 1
+        },
+        {
+          "id": "rpg.tonic_recipe",
+          "label": "tonicRecipe",
+          "inputs": {
+            "rpg.food": 1,
+            "rpg.coin": 1
+          },
+          "output": "rpg.tonic",
+          "quantity": 1
+        }
+      ],
+      "npcs": [
+        {
+          "id": "rpg.camp_guide",
+          "label": "newGuide",
+          "region": "rpg.enchanted_academy.entry",
+          "dayCell": [
+            1,
+            0
+          ],
+          "nightCell": [
+            5,
+            0
+          ],
+          "start": 0,
+          "end": 1080,
+          "friendship": 1,
+          "companion": true
+        }
+      ],
+      "quests": [
+        {
+          "id": "rpg.first_steps",
+          "label": "firstSteps",
+          "event": "move",
+          "goal": 1
+        },
+        {
+          "id": "rpg.forager_path",
+          "label": "foragerQuest",
+          "event": "craft",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.explorer_path",
+          "label": "explorerQuest",
+          "event": "portal",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.return_camp",
+          "label": "returnQuest",
+          "event": "interact",
+          "goal": 1,
+          "prerequisite": "rpg.explorer_path"
+        }
+      ],
+      "events": [
+        {
+          "id": "rpg.camp_gathering",
+          "label": "festival",
+          "minute": 0,
+          "prerequisite": "rpg.first_steps",
+          "repeat": true
+        }
+      ],
+      "containers": {
+        "rpg.camp_chest": 100
+      }
+    },
+    "story": {
+      "id": "rpg_academy",
+      "start": "start",
+      "nodes": [
+        {
+          "id": "start",
+          "kind": "dialogue",
+          "text": "storyLine",
+          "next": "offer"
+        },
+        {
+          "id": "offer",
+          "kind": "choice",
+          "text": "storyLine",
+          "choices": [
+            {
+              "id": "accept",
+              "text": "acceptQuest",
+              "destination": "puzzle"
+            },
+            {
+              "id": "decline",
+              "text": "declineQuest",
+              "destination": "start"
+            }
+          ]
+        },
+        {
+          "id": "puzzle",
+          "kind": "puzzle",
+          "success": "ending",
+          "failure": "offer"
+        },
+        {
+          "id": "ending",
+          "kind": "ending",
+          "text": "storyEnd",
+          "ending": "academy_complete"
+        }
+      ]
     }
   },
   {
@@ -1499,7 +3200,47 @@
         "ready": "Ready",
         "className": "Keeper",
         "acceptQuest": "Accept Quest",
-        "declineQuest": "Decline Quest"
+        "declineQuest": "Decline Quest",
+        "journal": "Quest Journal",
+        "classes": "Character Classes",
+        "skills": "Class Skills",
+        "recipes": "Recipes",
+        "containers": "Containers",
+        "party": "Party",
+        "calendar": "World Events",
+        "interact": "Interact",
+        "recruit": "Recruit",
+        "dismiss": "Dismiss",
+        "learn": "Learn",
+        "choose": "Choose",
+        "complete": "Complete",
+        "locked": "Locked",
+        "inventoryItem": "Item",
+        "campChest": "Camp Chest",
+        "newGuide": "Camp Guide",
+        "firstSteps": "First Steps",
+        "foragerQuest": "Forager's Path",
+        "explorerQuest": "Explorer's Path",
+        "returnQuest": "Return to Camp",
+        "festival": "Daily Camp Gathering",
+        "lantern": "Lantern",
+        "tonic": "Tonic",
+        "lanternRecipe": "Make Lantern",
+        "tonicRecipe": "Brew Tonic",
+        "keeperClass": "Keeper",
+        "guardianClass": "Guardian",
+        "scoutClass": "Scout",
+        "scholarClass": "Scholar",
+        "mysticClass": "Mystic",
+        "classSkill": "Class Technique",
+        "advancedSkill": "Advanced Technique",
+        "advanceStory": "Continue Story",
+        "saveInfo": "Save Information",
+        "slotRevision": "Revision",
+        "savedDay": "Saved Day",
+        "reconnect": "Reconnect",
+        "releaseSeat": "Leave Session",
+        "sharedClock": "Shared Clock"
       },
       "es": {
         "title": "Expedición cooperativa",
@@ -1587,7 +3328,299 @@
         "ready": "Listo",
         "className": "Guardián",
         "acceptQuest": "Aceptar Misión",
-        "declineQuest": "Rechazar Misión"
+        "declineQuest": "Rechazar Misión",
+        "journal": "Diario de Misiones",
+        "classes": "Clases de Personaje",
+        "skills": "Habilidades de Clase",
+        "recipes": "Recetas",
+        "containers": "Contenedores",
+        "party": "Grupo",
+        "calendar": "Eventos del Mundo",
+        "interact": "Interactuar",
+        "recruit": "Reclutar",
+        "dismiss": "Despedir",
+        "learn": "Aprender",
+        "choose": "Elegir",
+        "complete": "Completa",
+        "locked": "Bloqueada",
+        "inventoryItem": "Objeto",
+        "campChest": "Cofre del Campamento",
+        "newGuide": "Guía del Campamento",
+        "firstSteps": "Primeros Pasos",
+        "foragerQuest": "Camino del Recolector",
+        "explorerQuest": "Camino del Explorador",
+        "returnQuest": "Regreso al Campamento",
+        "festival": "Reunión Diaria del Campamento",
+        "lantern": "Linterna",
+        "tonic": "Tónico",
+        "lanternRecipe": "Crear Linterna",
+        "tonicRecipe": "Preparar Tónico",
+        "keeperClass": "Guardián",
+        "guardianClass": "Defensor",
+        "scoutClass": "Explorador",
+        "scholarClass": "Estudiante",
+        "mysticClass": "Místico",
+        "classSkill": "Técnica de Clase",
+        "advancedSkill": "Técnica Avanzada",
+        "advanceStory": "Continuar Historia",
+        "saveInfo": "Información de Guardado",
+        "slotRevision": "Revisión",
+        "savedDay": "Día Guardado",
+        "reconnect": "Reconectar",
+        "releaseSeat": "Salir de la Sesión",
+        "sharedClock": "Reloj Compartido"
+      }
+    },
+    "systems": {
+      "version": 1,
+      "classes": [
+        {
+          "id": "rpg.keeper",
+          "label": "keeperClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.guardian",
+          "label": "guardianClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scout",
+          "label": "scoutClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scholar",
+          "label": "scholarClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.mystic",
+          "label": "mysticClass",
+          "health": 16,
+          "energy": 14,
+          "attack": 4
+        }
+      ],
+      "skills": [
+        {
+          "id": "rpg.keeper.technique",
+          "label": "classSkill",
+          "class": "rpg.keeper",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.keeper.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.keeper",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.keeper.technique"
+        },
+        {
+          "id": "rpg.guardian.technique",
+          "label": "classSkill",
+          "class": "rpg.guardian",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.guardian.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.guardian",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.guardian.technique"
+        },
+        {
+          "id": "rpg.scout.technique",
+          "label": "classSkill",
+          "class": "rpg.scout",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scout.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scout",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scout.technique"
+        },
+        {
+          "id": "rpg.scholar.technique",
+          "label": "classSkill",
+          "class": "rpg.scholar",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scholar.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scholar",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scholar.technique"
+        },
+        {
+          "id": "rpg.mystic.technique",
+          "label": "classSkill",
+          "class": "rpg.mystic",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.mystic.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.mystic",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.mystic.technique"
+        }
+      ],
+      "items": [
+        {
+          "id": "rpg.wood",
+          "label": "wood",
+          "stack": 99999,
+          "kind": "material"
+        },
+        {
+          "id": "rpg.food",
+          "label": "food",
+          "stack": 99999,
+          "kind": "consumable",
+          "power": 4
+        },
+        {
+          "id": "rpg.tool",
+          "label": "tool",
+          "stack": 99999,
+          "kind": "equipment",
+          "power": 1
+        },
+        {
+          "id": "rpg.coin",
+          "label": "coin",
+          "stack": 99999,
+          "kind": "currency"
+        },
+        {
+          "id": "rpg.lantern",
+          "label": "lantern",
+          "stack": 4,
+          "kind": "equipment",
+          "power": 2
+        },
+        {
+          "id": "rpg.tonic",
+          "label": "tonic",
+          "stack": 10,
+          "kind": "consumable",
+          "power": 5
+        }
+      ],
+      "recipes": [
+        {
+          "id": "rpg.lantern_recipe",
+          "label": "lanternRecipe",
+          "inputs": {
+            "rpg.wood": 2
+          },
+          "output": "rpg.lantern",
+          "quantity": 1
+        },
+        {
+          "id": "rpg.tonic_recipe",
+          "label": "tonicRecipe",
+          "inputs": {
+            "rpg.food": 1,
+            "rpg.coin": 1
+          },
+          "output": "rpg.tonic",
+          "quantity": 1
+        }
+      ],
+      "npcs": [
+        {
+          "id": "rpg.camp_guide",
+          "label": "newGuide",
+          "region": "rpg.cooperative_expedition.entry",
+          "dayCell": [
+            1,
+            0
+          ],
+          "nightCell": [
+            5,
+            0
+          ],
+          "start": 0,
+          "end": 1080,
+          "friendship": 1,
+          "companion": true
+        }
+      ],
+      "quests": [
+        {
+          "id": "rpg.first_steps",
+          "label": "firstSteps",
+          "event": "move",
+          "goal": 1
+        },
+        {
+          "id": "rpg.forager_path",
+          "label": "foragerQuest",
+          "event": "craft",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.explorer_path",
+          "label": "explorerQuest",
+          "event": "portal",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.return_camp",
+          "label": "returnQuest",
+          "event": "interact",
+          "goal": 1,
+          "prerequisite": "rpg.explorer_path"
+        }
+      ],
+      "events": [
+        {
+          "id": "rpg.camp_gathering",
+          "label": "festival",
+          "minute": 0,
+          "prerequisite": "rpg.first_steps",
+          "repeat": true
+        }
+      ],
+      "containers": {
+        "rpg.camp_chest": 100
       }
     }
   }
