@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "capacity": 64,
   "features": {
-    "combat": false,
+    "combat": true,
     "pvp": false,
     "market": false
   },
@@ -824,11 +824,11 @@
     },
     "mmo.moonlight_academy": {
       "access": "private",
-      "capacity": 1
+      "capacity": 4
     },
     "mmo.crystal_hollow": {
       "access": "private",
-      "capacity": 1
+      "capacity": 4
     },
     "mmo.blossom_marketplace": {
       "access": "public",
@@ -836,7 +836,1203 @@
     },
     "mmo.bunny_haven": {
       "access": "private",
-      "capacity": 1
+      "capacity": 4
+    }
+  },
+  "combatAdventure": {
+    "schemaVersion": 2,
+    "world": {
+      "schemaVersion": 1,
+      "id": "rpg.dungeon_adventure",
+      "combatMode": "turnBased",
+      "startRegion": "rpg.dungeon_adventure.entry",
+      "regions": [
+        {
+          "id": "rpg.dungeon_adventure.entry",
+          "perspective": "topDown",
+          "width": 6,
+          "height": 5,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                1,
+                0
+              ],
+              "destination": "rpg.dungeon_adventure.interior",
+              "arrival": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rpg.dungeon_adventure.interior",
+          "perspective": "topDown",
+          "width": 4,
+          "height": 4,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                0,
+                0
+              ],
+              "destination": "rpg.dungeon_adventure.entry",
+              "arrival": [
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "localization": {
+        "en": {
+          "title": "Dungeon Adventure"
+        },
+        "es": {
+          "title": "Aventura en la mazmorra"
+        }
+      }
+    },
+    "activity": "rpg.gathering",
+    "goal": 1,
+    "enemyHealth": 9,
+    "enemyDamage": 2,
+    "classId": "rpg.guardian",
+    "cooperative": false,
+    "narrative": false,
+    "labels": {
+      "en": {
+        "title": "Dungeon Adventure",
+        "gather": "Gather or Harvest",
+        "craft": "Craft Tool",
+        "equip": "Equip / Unequip",
+        "consume": "Eat",
+        "buy": "Buy Food",
+        "sell": "Sell Wood",
+        "talk": "Talk to Guide",
+        "assist": "Companion Help",
+        "attack": "Attack",
+        "defend": "Defend",
+        "wait": "Advance Day",
+        "jump": "Jump",
+        "portal": "Enter / Exit",
+        "startPuzzle": "Start Puzzle",
+        "solvePuzzle": "Solve Puzzle",
+        "cancelPuzzle": "Cancel Puzzle",
+        "health": "Health",
+        "energy": "Energy",
+        "level": "Level",
+        "xp": "XP",
+        "quest": "Quest",
+        "inventory": "Inventory",
+        "relationship": "Friendship",
+        "day": "Day",
+        "region": "Region",
+        "enemy": "Enemy",
+        "save": "Save",
+        "load": "Load",
+        "reset": "Start Over",
+        "pause": "Pause",
+        "resume": "Resume",
+        "north": "Up",
+        "south": "Down",
+        "east": "Right",
+        "west": "Left",
+        "error": "Action unavailable or failed",
+        "npc": "Guide",
+        "guide": "Guide Available",
+        "puzzle": "Puzzle",
+        "status": "Status",
+        "host": "Host",
+        "join": "Join",
+        "leave": "Leave",
+        "address": "Host Address",
+        "code": "Join Code",
+        "coop": "Cooperative Session",
+        "resource": "Resource",
+        "wood": "Wood",
+        "food": "Food",
+        "tool": "Tool",
+        "coin": "Coin",
+        "ally": "Companion",
+        "intro": "Explore the region, complete the quest and save your progress.",
+        "farming": "Farming",
+        "fishing": "Fishing",
+        "cooking": "Cooking",
+        "crafting": "Crafting",
+        "shopEconomy": "Shop",
+        "petCare": "Pet Care",
+        "activityStep": "Next Activity Step",
+        "manual": "Manual",
+        "auto": "Automatic",
+        "rpgReferences": "RPG References",
+        "questComplete": "Quest Complete",
+        "guideLine": "Welcome! Explore and help our village.",
+        "storyLine": "The academy guide invites you to solve a puzzle.",
+        "storyEnd": "You solved the academy puzzle.",
+        "lanWarning": "Use only on a trusted local Wi-Fi network. Keep this screen open on the host.",
+        "jumpEast": "Jump Right",
+        "jumpWest": "Jump Left",
+        "deposit": "Store Wood",
+        "withdraw": "Retrieve Wood",
+        "train": "Train Skill",
+        "skillPoints": "Skill Points",
+        "training": "Training",
+        "storedWood": "Stored Wood",
+        "bonusQuest": "Follow-up Quest",
+        "attackPower": "Attack Power",
+        "defeated": "Defeated",
+        "guarding": "Guarding",
+        "tired": "Tired",
+        "ready": "Ready",
+        "className": "Guardian",
+        "acceptQuest": "Accept Quest",
+        "declineQuest": "Decline Quest",
+        "journal": "Quest Journal",
+        "classes": "Character Classes",
+        "skills": "Class Skills",
+        "recipes": "Recipes",
+        "containers": "Containers",
+        "party": "Party",
+        "calendar": "World Events",
+        "interact": "Interact",
+        "recruit": "Recruit",
+        "dismiss": "Dismiss",
+        "learn": "Learn",
+        "choose": "Choose",
+        "complete": "Complete",
+        "locked": "Locked",
+        "inventoryItem": "Item",
+        "campChest": "Camp Chest",
+        "newGuide": "Camp Guide",
+        "firstSteps": "First Steps",
+        "foragerQuest": "Forager's Path",
+        "explorerQuest": "Explorer's Path",
+        "returnQuest": "Return to Camp",
+        "festival": "Daily Camp Gathering",
+        "lantern": "Lantern",
+        "tonic": "Tonic",
+        "lanternRecipe": "Make Lantern",
+        "tonicRecipe": "Brew Tonic",
+        "keeperClass": "Keeper",
+        "guardianClass": "Guardian",
+        "scoutClass": "Scout",
+        "scholarClass": "Scholar",
+        "mysticClass": "Mystic",
+        "classSkill": "Class Technique",
+        "advancedSkill": "Advanced Technique",
+        "advanceStory": "Continue Story",
+        "saveInfo": "Save Information",
+        "slotRevision": "Revision",
+        "savedDay": "Saved Day",
+        "reconnect": "Reconnect",
+        "releaseSeat": "Leave Session",
+        "sharedClock": "Shared Clock"
+      },
+      "es": {
+        "title": "Aventura en la mazmorra",
+        "gather": "Recolectar o Cosechar",
+        "craft": "Fabricar Herramienta",
+        "equip": "Equipar / Desequipar",
+        "consume": "Comer",
+        "buy": "Comprar Comida",
+        "sell": "Vender Madera",
+        "talk": "Hablar con Guía",
+        "assist": "Ayuda del Compañero",
+        "attack": "Atacar",
+        "defend": "Defender",
+        "wait": "Avanzar Día",
+        "jump": "Saltar",
+        "portal": "Entrar / Salir",
+        "startPuzzle": "Iniciar Rompecabezas",
+        "solvePuzzle": "Resolver Rompecabezas",
+        "cancelPuzzle": "Cancelar Rompecabezas",
+        "health": "Salud",
+        "energy": "Energía",
+        "level": "Nivel",
+        "xp": "XP",
+        "quest": "Misión",
+        "inventory": "Inventario",
+        "relationship": "Amistad",
+        "day": "Día",
+        "region": "Región",
+        "enemy": "Enemigo",
+        "save": "Guardar",
+        "load": "Cargar",
+        "reset": "Reiniciar",
+        "pause": "Pausar",
+        "resume": "Continuar",
+        "north": "Arriba",
+        "south": "Abajo",
+        "east": "Derecha",
+        "west": "Izquierda",
+        "error": "Acción no disponible o fallida",
+        "npc": "Guía",
+        "guide": "Guía Disponible",
+        "puzzle": "Rompecabezas",
+        "status": "Estado",
+        "host": "Alojar",
+        "join": "Unirse",
+        "leave": "Salir",
+        "address": "Dirección del Anfitrión",
+        "code": "Código de Acceso",
+        "coop": "Sesión Cooperativa",
+        "resource": "Recurso",
+        "wood": "Madera",
+        "food": "Comida",
+        "tool": "Herramienta",
+        "coin": "Moneda",
+        "ally": "Compañero",
+        "intro": "Explora la región, completa la misión y guarda tu progreso.",
+        "farming": "Agricultura",
+        "fishing": "Pesca",
+        "cooking": "Cocina",
+        "crafting": "Artesanía",
+        "shopEconomy": "Tienda",
+        "petCare": "Cuidado de Mascotas",
+        "activityStep": "Siguiente Paso",
+        "manual": "Manual",
+        "auto": "Automático",
+        "rpgReferences": "Referencias RPG",
+        "questComplete": "Misión Completa",
+        "guideLine": "¡Bienvenido! Explora y ayuda a nuestra aldea.",
+        "storyLine": "La guía de la academia te invita a resolver un rompecabezas.",
+        "storyEnd": "Resolviste el rompecabezas de la academia.",
+        "lanWarning": "Usa solo una red Wi-Fi local de confianza. Mantén abierta esta pantalla en el anfitrión.",
+        "jumpEast": "Saltar a la Derecha",
+        "jumpWest": "Saltar a la Izquierda",
+        "deposit": "Guardar Madera",
+        "withdraw": "Retirar Madera",
+        "train": "Entrenar Habilidad",
+        "skillPoints": "Puntos de Habilidad",
+        "training": "Entrenamiento",
+        "storedWood": "Madera Almacenada",
+        "bonusQuest": "Misión Adicional",
+        "attackPower": "Poder de Ataque",
+        "defeated": "Derrotado",
+        "guarding": "Defendiendo",
+        "tired": "Cansado",
+        "ready": "Listo",
+        "className": "Defensor",
+        "acceptQuest": "Aceptar Misión",
+        "declineQuest": "Rechazar Misión",
+        "journal": "Diario de Misiones",
+        "classes": "Clases de Personaje",
+        "skills": "Habilidades de Clase",
+        "recipes": "Recetas",
+        "containers": "Contenedores",
+        "party": "Grupo",
+        "calendar": "Eventos del Mundo",
+        "interact": "Interactuar",
+        "recruit": "Reclutar",
+        "dismiss": "Despedir",
+        "learn": "Aprender",
+        "choose": "Elegir",
+        "complete": "Completa",
+        "locked": "Bloqueada",
+        "inventoryItem": "Objeto",
+        "campChest": "Cofre del Campamento",
+        "newGuide": "Guía del Campamento",
+        "firstSteps": "Primeros Pasos",
+        "foragerQuest": "Camino del Recolector",
+        "explorerQuest": "Camino del Explorador",
+        "returnQuest": "Regreso al Campamento",
+        "festival": "Reunión Diaria del Campamento",
+        "lantern": "Linterna",
+        "tonic": "Tónico",
+        "lanternRecipe": "Crear Linterna",
+        "tonicRecipe": "Preparar Tónico",
+        "keeperClass": "Guardián",
+        "guardianClass": "Defensor",
+        "scoutClass": "Explorador",
+        "scholarClass": "Estudiante",
+        "mysticClass": "Místico",
+        "classSkill": "Técnica de Clase",
+        "advancedSkill": "Técnica Avanzada",
+        "advanceStory": "Continuar Historia",
+        "saveInfo": "Información de Guardado",
+        "slotRevision": "Revisión",
+        "savedDay": "Día Guardado",
+        "reconnect": "Reconectar",
+        "releaseSeat": "Salir de la Sesión",
+        "sharedClock": "Reloj Compartido"
+      }
+    },
+    "systems": {
+      "version": 1,
+      "classes": [
+        {
+          "id": "rpg.keeper",
+          "label": "keeperClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.guardian",
+          "label": "guardianClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scout",
+          "label": "scoutClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scholar",
+          "label": "scholarClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.mystic",
+          "label": "mysticClass",
+          "health": 16,
+          "energy": 14,
+          "attack": 4
+        }
+      ],
+      "skills": [
+        {
+          "id": "rpg.keeper.technique",
+          "label": "classSkill",
+          "class": "rpg.keeper",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.keeper.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.keeper",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.keeper.technique"
+        },
+        {
+          "id": "rpg.guardian.technique",
+          "label": "classSkill",
+          "class": "rpg.guardian",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.guardian.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.guardian",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.guardian.technique"
+        },
+        {
+          "id": "rpg.scout.technique",
+          "label": "classSkill",
+          "class": "rpg.scout",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scout.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scout",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scout.technique"
+        },
+        {
+          "id": "rpg.scholar.technique",
+          "label": "classSkill",
+          "class": "rpg.scholar",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scholar.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scholar",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scholar.technique"
+        },
+        {
+          "id": "rpg.mystic.technique",
+          "label": "classSkill",
+          "class": "rpg.mystic",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.mystic.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.mystic",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.mystic.technique"
+        }
+      ],
+      "items": [
+        {
+          "id": "rpg.wood",
+          "label": "wood",
+          "stack": 99999,
+          "kind": "material"
+        },
+        {
+          "id": "rpg.food",
+          "label": "food",
+          "stack": 99999,
+          "kind": "consumable",
+          "power": 4
+        },
+        {
+          "id": "rpg.tool",
+          "label": "tool",
+          "stack": 99999,
+          "kind": "equipment",
+          "power": 1
+        },
+        {
+          "id": "rpg.coin",
+          "label": "coin",
+          "stack": 99999,
+          "kind": "currency"
+        },
+        {
+          "id": "rpg.lantern",
+          "label": "lantern",
+          "stack": 4,
+          "kind": "equipment",
+          "power": 2
+        },
+        {
+          "id": "rpg.tonic",
+          "label": "tonic",
+          "stack": 10,
+          "kind": "consumable",
+          "power": 5
+        }
+      ],
+      "recipes": [
+        {
+          "id": "rpg.lantern_recipe",
+          "label": "lanternRecipe",
+          "inputs": {
+            "rpg.wood": 2
+          },
+          "output": "rpg.lantern",
+          "quantity": 1
+        },
+        {
+          "id": "rpg.tonic_recipe",
+          "label": "tonicRecipe",
+          "inputs": {
+            "rpg.food": 1,
+            "rpg.coin": 1
+          },
+          "output": "rpg.tonic",
+          "quantity": 1
+        }
+      ],
+      "npcs": [
+        {
+          "id": "rpg.camp_guide",
+          "label": "newGuide",
+          "region": "rpg.dungeon_adventure.entry",
+          "dayCell": [
+            1,
+            0
+          ],
+          "nightCell": [
+            5,
+            0
+          ],
+          "start": 0,
+          "end": 1080,
+          "friendship": 1,
+          "companion": true
+        }
+      ],
+      "quests": [
+        {
+          "id": "rpg.first_steps",
+          "label": "firstSteps",
+          "event": "move",
+          "goal": 1
+        },
+        {
+          "id": "rpg.forager_path",
+          "label": "foragerQuest",
+          "event": "craft",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.explorer_path",
+          "label": "explorerQuest",
+          "event": "portal",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.return_camp",
+          "label": "returnQuest",
+          "event": "interact",
+          "goal": 1,
+          "prerequisite": "rpg.explorer_path"
+        }
+      ],
+      "events": [
+        {
+          "id": "rpg.camp_gathering",
+          "label": "festival",
+          "minute": 0,
+          "prerequisite": "rpg.first_steps",
+          "repeat": true
+        }
+      ],
+      "containers": {
+        "rpg.camp_chest": 100
+      }
+    }
+  },
+  "activityAdventure": {
+    "schemaVersion": 2,
+    "world": {
+      "schemaVersion": 1,
+      "id": "rpg.peaceful_village",
+      "combatMode": "peaceful",
+      "startRegion": "rpg.peaceful_village.entry",
+      "regions": [
+        {
+          "id": "rpg.peaceful_village.entry",
+          "perspective": "topDown",
+          "width": 6,
+          "height": 5,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                1,
+                0
+              ],
+              "destination": "rpg.peaceful_village.interior",
+              "arrival": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rpg.peaceful_village.interior",
+          "perspective": "topDown",
+          "width": 4,
+          "height": 4,
+          "spawn": [
+            0,
+            0
+          ],
+          "blocked": [
+            [
+              2,
+              2
+            ]
+          ],
+          "portals": [
+            {
+              "source": [
+                0,
+                0
+              ],
+              "destination": "rpg.peaceful_village.entry",
+              "arrival": [
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "localization": {
+        "en": {
+          "title": "Peaceful Village"
+        },
+        "es": {
+          "title": "Aldea tranquila"
+        }
+      }
+    },
+    "activity": "rpg.farming",
+    "goal": 3,
+    "enemyHealth": 0,
+    "enemyDamage": 0,
+    "classId": "rpg.keeper",
+    "cooperative": false,
+    "narrative": false,
+    "labels": {
+      "en": {
+        "title": "Peaceful Village",
+        "gather": "Gather or Harvest",
+        "craft": "Craft Tool",
+        "equip": "Equip / Unequip",
+        "consume": "Eat",
+        "buy": "Buy Food",
+        "sell": "Sell Wood",
+        "talk": "Talk to Guide",
+        "assist": "Companion Help",
+        "attack": "Attack",
+        "defend": "Defend",
+        "wait": "Advance Day",
+        "jump": "Jump",
+        "portal": "Enter / Exit",
+        "startPuzzle": "Start Puzzle",
+        "solvePuzzle": "Solve Puzzle",
+        "cancelPuzzle": "Cancel Puzzle",
+        "health": "Health",
+        "energy": "Energy",
+        "level": "Level",
+        "xp": "XP",
+        "quest": "Quest",
+        "inventory": "Inventory",
+        "relationship": "Friendship",
+        "day": "Day",
+        "region": "Region",
+        "enemy": "Enemy",
+        "save": "Save",
+        "load": "Load",
+        "reset": "Start Over",
+        "pause": "Pause",
+        "resume": "Resume",
+        "north": "Up",
+        "south": "Down",
+        "east": "Right",
+        "west": "Left",
+        "error": "Action unavailable or failed",
+        "npc": "Guide",
+        "guide": "Guide Available",
+        "puzzle": "Puzzle",
+        "status": "Status",
+        "host": "Host",
+        "join": "Join",
+        "leave": "Leave",
+        "address": "Host Address",
+        "code": "Join Code",
+        "coop": "Cooperative Session",
+        "resource": "Resource",
+        "wood": "Wood",
+        "food": "Food",
+        "tool": "Tool",
+        "coin": "Coin",
+        "ally": "Companion",
+        "intro": "Explore the region, complete the quest and save your progress.",
+        "farming": "Farming",
+        "fishing": "Fishing",
+        "cooking": "Cooking",
+        "crafting": "Crafting",
+        "shopEconomy": "Shop",
+        "petCare": "Pet Care",
+        "activityStep": "Next Activity Step",
+        "manual": "Manual",
+        "auto": "Automatic",
+        "rpgReferences": "RPG References",
+        "questComplete": "Quest Complete",
+        "guideLine": "Welcome! Explore and help our village.",
+        "storyLine": "The academy guide invites you to solve a puzzle.",
+        "storyEnd": "You solved the academy puzzle.",
+        "lanWarning": "Use only on a trusted local Wi-Fi network. Keep this screen open on the host.",
+        "jumpEast": "Jump Right",
+        "jumpWest": "Jump Left",
+        "deposit": "Store Wood",
+        "withdraw": "Retrieve Wood",
+        "train": "Train Skill",
+        "skillPoints": "Skill Points",
+        "training": "Training",
+        "storedWood": "Stored Wood",
+        "bonusQuest": "Follow-up Quest",
+        "attackPower": "Attack Power",
+        "defeated": "Defeated",
+        "guarding": "Guarding",
+        "tired": "Tired",
+        "ready": "Ready",
+        "className": "Keeper",
+        "acceptQuest": "Accept Quest",
+        "declineQuest": "Decline Quest",
+        "journal": "Quest Journal",
+        "classes": "Character Classes",
+        "skills": "Class Skills",
+        "recipes": "Recipes",
+        "containers": "Containers",
+        "party": "Party",
+        "calendar": "World Events",
+        "interact": "Interact",
+        "recruit": "Recruit",
+        "dismiss": "Dismiss",
+        "learn": "Learn",
+        "choose": "Choose",
+        "complete": "Complete",
+        "locked": "Locked",
+        "inventoryItem": "Item",
+        "campChest": "Camp Chest",
+        "newGuide": "Camp Guide",
+        "firstSteps": "First Steps",
+        "foragerQuest": "Forager's Path",
+        "explorerQuest": "Explorer's Path",
+        "returnQuest": "Return to Camp",
+        "festival": "Daily Camp Gathering",
+        "lantern": "Lantern",
+        "tonic": "Tonic",
+        "lanternRecipe": "Make Lantern",
+        "tonicRecipe": "Brew Tonic",
+        "keeperClass": "Keeper",
+        "guardianClass": "Guardian",
+        "scoutClass": "Scout",
+        "scholarClass": "Scholar",
+        "mysticClass": "Mystic",
+        "classSkill": "Class Technique",
+        "advancedSkill": "Advanced Technique",
+        "advanceStory": "Continue Story",
+        "saveInfo": "Save Information",
+        "slotRevision": "Revision",
+        "savedDay": "Saved Day",
+        "reconnect": "Reconnect",
+        "releaseSeat": "Leave Session",
+        "sharedClock": "Shared Clock"
+      },
+      "es": {
+        "title": "Aldea tranquila",
+        "gather": "Recolectar o Cosechar",
+        "craft": "Fabricar Herramienta",
+        "equip": "Equipar / Desequipar",
+        "consume": "Comer",
+        "buy": "Comprar Comida",
+        "sell": "Vender Madera",
+        "talk": "Hablar con Guía",
+        "assist": "Ayuda del Compañero",
+        "attack": "Atacar",
+        "defend": "Defender",
+        "wait": "Avanzar Día",
+        "jump": "Saltar",
+        "portal": "Entrar / Salir",
+        "startPuzzle": "Iniciar Rompecabezas",
+        "solvePuzzle": "Resolver Rompecabezas",
+        "cancelPuzzle": "Cancelar Rompecabezas",
+        "health": "Salud",
+        "energy": "Energía",
+        "level": "Nivel",
+        "xp": "XP",
+        "quest": "Misión",
+        "inventory": "Inventario",
+        "relationship": "Amistad",
+        "day": "Día",
+        "region": "Región",
+        "enemy": "Enemigo",
+        "save": "Guardar",
+        "load": "Cargar",
+        "reset": "Reiniciar",
+        "pause": "Pausar",
+        "resume": "Continuar",
+        "north": "Arriba",
+        "south": "Abajo",
+        "east": "Derecha",
+        "west": "Izquierda",
+        "error": "Acción no disponible o fallida",
+        "npc": "Guía",
+        "guide": "Guía Disponible",
+        "puzzle": "Rompecabezas",
+        "status": "Estado",
+        "host": "Alojar",
+        "join": "Unirse",
+        "leave": "Salir",
+        "address": "Dirección del Anfitrión",
+        "code": "Código de Acceso",
+        "coop": "Sesión Cooperativa",
+        "resource": "Recurso",
+        "wood": "Madera",
+        "food": "Comida",
+        "tool": "Herramienta",
+        "coin": "Moneda",
+        "ally": "Compañero",
+        "intro": "Explora la región, completa la misión y guarda tu progreso.",
+        "farming": "Agricultura",
+        "fishing": "Pesca",
+        "cooking": "Cocina",
+        "crafting": "Artesanía",
+        "shopEconomy": "Tienda",
+        "petCare": "Cuidado de Mascotas",
+        "activityStep": "Siguiente Paso",
+        "manual": "Manual",
+        "auto": "Automático",
+        "rpgReferences": "Referencias RPG",
+        "questComplete": "Misión Completa",
+        "guideLine": "¡Bienvenido! Explora y ayuda a nuestra aldea.",
+        "storyLine": "La guía de la academia te invita a resolver un rompecabezas.",
+        "storyEnd": "Resolviste el rompecabezas de la academia.",
+        "lanWarning": "Usa solo una red Wi-Fi local de confianza. Mantén abierta esta pantalla en el anfitrión.",
+        "jumpEast": "Saltar a la Derecha",
+        "jumpWest": "Saltar a la Izquierda",
+        "deposit": "Guardar Madera",
+        "withdraw": "Retirar Madera",
+        "train": "Entrenar Habilidad",
+        "skillPoints": "Puntos de Habilidad",
+        "training": "Entrenamiento",
+        "storedWood": "Madera Almacenada",
+        "bonusQuest": "Misión Adicional",
+        "attackPower": "Poder de Ataque",
+        "defeated": "Derrotado",
+        "guarding": "Defendiendo",
+        "tired": "Cansado",
+        "ready": "Listo",
+        "className": "Guardián",
+        "acceptQuest": "Aceptar Misión",
+        "declineQuest": "Rechazar Misión",
+        "journal": "Diario de Misiones",
+        "classes": "Clases de Personaje",
+        "skills": "Habilidades de Clase",
+        "recipes": "Recetas",
+        "containers": "Contenedores",
+        "party": "Grupo",
+        "calendar": "Eventos del Mundo",
+        "interact": "Interactuar",
+        "recruit": "Reclutar",
+        "dismiss": "Despedir",
+        "learn": "Aprender",
+        "choose": "Elegir",
+        "complete": "Completa",
+        "locked": "Bloqueada",
+        "inventoryItem": "Objeto",
+        "campChest": "Cofre del Campamento",
+        "newGuide": "Guía del Campamento",
+        "firstSteps": "Primeros Pasos",
+        "foragerQuest": "Camino del Recolector",
+        "explorerQuest": "Camino del Explorador",
+        "returnQuest": "Regreso al Campamento",
+        "festival": "Reunión Diaria del Campamento",
+        "lantern": "Linterna",
+        "tonic": "Tónico",
+        "lanternRecipe": "Crear Linterna",
+        "tonicRecipe": "Preparar Tónico",
+        "keeperClass": "Guardián",
+        "guardianClass": "Defensor",
+        "scoutClass": "Explorador",
+        "scholarClass": "Estudiante",
+        "mysticClass": "Místico",
+        "classSkill": "Técnica de Clase",
+        "advancedSkill": "Técnica Avanzada",
+        "advanceStory": "Continuar Historia",
+        "saveInfo": "Información de Guardado",
+        "slotRevision": "Revisión",
+        "savedDay": "Día Guardado",
+        "reconnect": "Reconectar",
+        "releaseSeat": "Salir de la Sesión",
+        "sharedClock": "Reloj Compartido"
+      }
+    },
+    "systems": {
+      "version": 1,
+      "classes": [
+        {
+          "id": "rpg.keeper",
+          "label": "keeperClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.guardian",
+          "label": "guardianClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scout",
+          "label": "scoutClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.scholar",
+          "label": "scholarClass",
+          "health": 20,
+          "energy": 10,
+          "attack": 3
+        },
+        {
+          "id": "rpg.mystic",
+          "label": "mysticClass",
+          "health": 16,
+          "energy": 14,
+          "attack": 4
+        }
+      ],
+      "skills": [
+        {
+          "id": "rpg.keeper.technique",
+          "label": "classSkill",
+          "class": "rpg.keeper",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.keeper.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.keeper",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.keeper.technique"
+        },
+        {
+          "id": "rpg.guardian.technique",
+          "label": "classSkill",
+          "class": "rpg.guardian",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.guardian.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.guardian",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.guardian.technique"
+        },
+        {
+          "id": "rpg.scout.technique",
+          "label": "classSkill",
+          "class": "rpg.scout",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scout.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scout",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scout.technique"
+        },
+        {
+          "id": "rpg.scholar.technique",
+          "label": "classSkill",
+          "class": "rpg.scholar",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.scholar.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.scholar",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.scholar.technique"
+        },
+        {
+          "id": "rpg.mystic.technique",
+          "label": "classSkill",
+          "class": "rpg.mystic",
+          "level": 2,
+          "cost": 1,
+          "attack": 1
+        },
+        {
+          "id": "rpg.mystic.advanced",
+          "label": "advancedSkill",
+          "class": "rpg.mystic",
+          "level": 3,
+          "cost": 1,
+          "attack": 2,
+          "prerequisite": "rpg.mystic.technique"
+        }
+      ],
+      "items": [
+        {
+          "id": "rpg.wood",
+          "label": "wood",
+          "stack": 99999,
+          "kind": "material"
+        },
+        {
+          "id": "rpg.food",
+          "label": "food",
+          "stack": 99999,
+          "kind": "consumable",
+          "power": 4
+        },
+        {
+          "id": "rpg.tool",
+          "label": "tool",
+          "stack": 99999,
+          "kind": "equipment",
+          "power": 1
+        },
+        {
+          "id": "rpg.coin",
+          "label": "coin",
+          "stack": 99999,
+          "kind": "currency"
+        },
+        {
+          "id": "rpg.lantern",
+          "label": "lantern",
+          "stack": 4,
+          "kind": "equipment",
+          "power": 2
+        },
+        {
+          "id": "rpg.tonic",
+          "label": "tonic",
+          "stack": 10,
+          "kind": "consumable",
+          "power": 5
+        }
+      ],
+      "recipes": [
+        {
+          "id": "rpg.lantern_recipe",
+          "label": "lanternRecipe",
+          "inputs": {
+            "rpg.wood": 2
+          },
+          "output": "rpg.lantern",
+          "quantity": 1
+        },
+        {
+          "id": "rpg.tonic_recipe",
+          "label": "tonicRecipe",
+          "inputs": {
+            "rpg.food": 1,
+            "rpg.coin": 1
+          },
+          "output": "rpg.tonic",
+          "quantity": 1
+        }
+      ],
+      "npcs": [
+        {
+          "id": "rpg.camp_guide",
+          "label": "newGuide",
+          "region": "rpg.peaceful_village.entry",
+          "dayCell": [
+            1,
+            0
+          ],
+          "nightCell": [
+            5,
+            0
+          ],
+          "start": 0,
+          "end": 1080,
+          "friendship": 1,
+          "companion": true
+        }
+      ],
+      "quests": [
+        {
+          "id": "rpg.first_steps",
+          "label": "firstSteps",
+          "event": "move",
+          "goal": 1
+        },
+        {
+          "id": "rpg.forager_path",
+          "label": "foragerQuest",
+          "event": "craft",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.explorer_path",
+          "label": "explorerQuest",
+          "event": "portal",
+          "goal": 1,
+          "prerequisite": "rpg.first_steps",
+          "branch": "rpg.camp_path"
+        },
+        {
+          "id": "rpg.return_camp",
+          "label": "returnQuest",
+          "event": "interact",
+          "goal": 1,
+          "prerequisite": "rpg.explorer_path"
+        }
+      ],
+      "events": [
+        {
+          "id": "rpg.camp_gathering",
+          "label": "festival",
+          "minute": 0,
+          "prerequisite": "rpg.first_steps",
+          "repeat": true
+        }
+      ],
+      "containers": {
+        "rpg.camp_chest": 100
+      }
     }
   }
 }
